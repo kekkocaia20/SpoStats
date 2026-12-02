@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "top_tracks": [
     {
       "rank": 1,
@@ -68,12 +68,13 @@
     },
     {
       "rank": 7,
-      "id": "70m2SuBHRCkxVpgqpXZPDk",
-      "name": "Sentire La Musica",
+      "id": "183pr9DuHYgTwCI5OLCfk4",
+      "name": "BADDIES IN HOLLANDA",
       "artists": [
-        "Kid Yugi"
+        "Issah",
+        "Frenna"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2733ab30d473a0720d4ba1337e8"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b27332324413978b5569d0d3d999"
     },
     {
       "rank": 8,
@@ -86,13 +87,12 @@
     },
     {
       "rank": 9,
-      "id": "183pr9DuHYgTwCI5OLCfk4",
-      "name": "BADDIES IN HOLLANDA",
+      "id": "70m2SuBHRCkxVpgqpXZPDk",
+      "name": "Sentire La Musica",
       "artists": [
-        "Issah",
-        "Frenna"
+        "Kid Yugi"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b27332324413978b5569d0d3d999"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2733ab30d473a0720d4ba1337e8"
     },
     {
       "rank": 10,
@@ -134,21 +134,21 @@
     },
     {
       "rank": 14,
-      "id": "7IyygFpQSALMtRffTAeUY0",
-      "name": "Intro",
-      "artists": [
-        "Dark Polo Gang"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2732ff1775d322ed6aa03136b05"
-    },
-    {
-      "rank": 15,
       "id": "1WM7v9ZYHlo8jGT8iObOhw",
       "name": "Non guardarmi così",
       "artists": [
         "Sfera Ebbasta"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
+      "rank": 15,
+      "id": "7IyygFpQSALMtRffTAeUY0",
+      "name": "Intro",
+      "artists": [
+        "Dark Polo Gang"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2732ff1775d322ed6aa03136b05"
     },
     {
       "rank": 16,
@@ -326,20 +326,114 @@
     },
     {
       "rank": 19,
+      "id": "0MSYpagcvnSP2o91Ji2OCw",
+      "name": "KM",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5ebc2f54145f8b9c46ec4eeb7e0"
+    },
+    {
+      "rank": 20,
       "id": "6JKLzRBKTJYf1Wko3cNr7P",
       "name": "Enzo Benz",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb8ae9b51e06ae01df8a815eba"
-    },
-    {
-      "rank": 20,
-      "id": "6PXiPeUVFrlaC1n8511ijT",
-      "name": "Side Baby",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb6b6b4eb857aba191a3c996e7"
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-02T17:55:51.495Z",
+      "id": "1A19Rhn0eiTnzv5roFgXXU",
+      "name": "Account",
+      "artists": [
+        "Sfera Ebbasta"
+      ]
+    },
+    {
+      "played_at": "2026-12-02T17:51:04.348Z",
+      "id": "2PGcxFm284PpdW3xAbxt1h",
+      "name": "Purosangue",
+      "artists": [
+        "Sfera Ebbasta"
+      ]
+    },
+    {
+      "played_at": "2026-12-02T07:42:21.408Z",
+      "id": "0goer5e8B6SJaTV2B51k6f",
+      "name": "La bandite",
+      "artists": [
+        "Jul"
+      ]
+    },
+    {
+      "played_at": "2026-12-02T07:33:26.558Z",
+      "id": "0ysMVMC3z0atSIfNUOhSO8",
+      "name": "TUTT OFF",
+      "artists": [
+        "Songop",
+        "UNDICI"
+      ]
+    },
+    {
+      "played_at": "2026-12-02T07:09:21.481Z",
+      "id": "6btWaIRrLQ6iZ9oLqQK1n0",
+      "name": "February Stories",
+      "artists": [
+        "KM",
+        "Jandro"
+      ]
+    },
+    {
+      "played_at": "2026-12-02T07:08:46.041Z",
+      "id": "1QByOvEjCWw5rWd5NAlVev",
+      "name": "BADDIE ANTHEM (feat. KM)",
+      "artists": [
+        "CHO",
+        "KM"
+      ]
+    },
+    {
+      "played_at": "2026-12-02T07:03:59.328Z",
+      "id": "3yW1q3R4FglYD4dUs2JbCA",
+      "name": "Cose Nostalgiche",
+      "artists": [
+        "Sfera Ebbasta"
+      ]
+    },
+    {
+      "played_at": "2026-12-02T07:00:31.134Z",
+      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
+      "name": "Victory Lap (feat. Shiva, Geolier)",
+      "artists": [
+        "Sfera Ebbasta",
+        "Shiva",
+        "Geolier"
+      ]
+    },
+    {
+      "played_at": "2026-12-02T06:54:02.761Z",
+      "id": "1A19Rhn0eiTnzv5roFgXXU",
+      "name": "Account",
+      "artists": [
+        "Sfera Ebbasta"
+      ]
+    },
+    {
+      "played_at": "2026-12-02T06:51:16.592Z",
+      "id": "1WM7v9ZYHlo8jGT8iObOhw",
+      "name": "Non guardarmi così",
+      "artists": [
+        "Sfera Ebbasta"
+      ]
+    },
+    {
+      "played_at": "2026-12-01T22:51:24.128Z",
+      "id": "183pr9DuHYgTwCI5OLCfk4",
+      "name": "BADDIES IN HOLLANDA",
+      "artists": [
+        "Issah",
+        "Frenna"
+      ]
+    },
     {
       "played_at": "2026-12-01T22:24:39.328Z",
       "id": "4evJIYYUEkRkh2KpJJTqyo",
@@ -681,98 +775,6 @@
       "artists": [
         "Noano",
         "Lil Kleine"
-      ]
-    },
-    {
-      "played_at": "2026-11-30T08:04:54.475Z",
-      "id": "5YHHKmrMGrgPK1rnHS9Oag",
-      "name": "BADBAD",
-      "artists": [
-        "Noano",
-        "KM"
-      ]
-    },
-    {
-      "played_at": "2026-11-30T06:58:26.936Z",
-      "id": "1D7sdScaOxtmb0lInM90SN",
-      "name": "UHLALA",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-11-30T06:52:02.723Z",
-      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
-      "name": "Victory Lap (feat. Shiva, Geolier)",
-      "artists": [
-        "Sfera Ebbasta",
-        "Shiva",
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-11-30T06:43:46.367Z",
-      "id": "2PGcxFm284PpdW3xAbxt1h",
-      "name": "Purosangue",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-11-29T22:44:00.855Z",
-      "id": "2PGcxFm284PpdW3xAbxt1h",
-      "name": "Purosangue",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-11-29T22:32:12.015Z",
-      "id": "3lFI8rgdb6ScFGyxin4Dh7",
-      "name": "Coscienza",
-      "artists": [
-        "Shiva"
-      ]
-    },
-    {
-      "played_at": "2026-11-29T22:29:07.115Z",
-      "id": "0cnt8TurPDB0URgPEFPT39",
-      "name": "EMANUELE E ANDREA (feat. Shiva)",
-      "artists": [
-        "Geolier",
-        "Shiva"
-      ]
-    },
-    {
-      "played_at": "2026-11-29T11:39:31.699Z",
-      "id": "6rYArJFrUOhqbirA5jnl8s",
-      "name": "CONSONANTI SULLE CINTE",
-      "artists": [
-        "Don Pietro"
-      ]
-    },
-    {
-      "played_at": "2026-11-29T00:06:07.700Z",
-      "id": "1A19Rhn0eiTnzv5roFgXXU",
-      "name": "Account",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-11-28T18:56:15.351Z",
-      "id": "2MBfz73GRofl4nPbCcIr6L",
-      "name": "DON'T TELL NOBODY",
-      "artists": [
-        "ANNA"
-      ]
-    },
-    {
-      "played_at": "2026-11-28T18:17:26.782Z",
-      "id": "3yW1q3R4FglYD4dUs2JbCA",
-      "name": "Cose Nostalgiche",
-      "artists": [
-        "Sfera Ebbasta"
       ]
     }
   ]
