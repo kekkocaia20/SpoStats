@@ -91,6 +91,7 @@ export default function App() {
         subtitle: t.artists.join(", "),
         image: t.album_image,
         prevRank: previousSnapshot ? prevMap.get(t.id) : t.rank,
+        spotifyUrl: `https://open.spotify.com/track/${t.id}`,
       }));
     }
 
@@ -105,6 +106,7 @@ export default function App() {
         subtitle: a.genres.slice(0, 3).join(" • ") || "Artista",
         image: a.image,
         prevRank: previousSnapshot ? prevMap.get(a.id) : a.rank,
+        spotifyUrl: `https://open.spotify.com/artist/${a.id}`,
       }));
     }
 
@@ -172,7 +174,6 @@ export default function App() {
           <>
             <StatsOverview snapshot={snapshot} />
 
-            {/* Tab bar: full-width su smartphone, compatta su tablet/desktop */}
             <div className="grid w-full grid-cols-3 rounded-2xl border border-zinc-800 bg-zinc-900/70 p-1 sm:inline-flex sm:w-auto">
               {tabs.map((tab) => {
                 const Icon = tab.icon;
