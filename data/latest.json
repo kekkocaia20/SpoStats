@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "top_tracks": [
     {
       "rank": 1,
@@ -41,6 +41,17 @@
     },
     {
       "rank": 5,
+      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
+      "name": "Victory Lap (feat. Shiva, Geolier)",
+      "artists": [
+        "Sfera Ebbasta",
+        "Shiva",
+        "Geolier"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
+      "rank": 6,
       "id": "4inV3hMxNSRxY2gE5FIVMO",
       "name": "Puglia Crime (feat. RRARI DAL TACCO, Young Hash, Darié Baby, Lil Parta, Scaccia, 9x21, LB GANG)",
       "artists": [
@@ -56,17 +67,6 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2733ab30d473a0720d4ba1337e8"
     },
     {
-      "rank": 6,
-      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
-      "name": "Victory Lap (feat. Shiva, Geolier)",
-      "artists": [
-        "Sfera Ebbasta",
-        "Shiva",
-        "Geolier"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
       "rank": 7,
       "id": "1A19Rhn0eiTnzv5roFgXXU",
       "name": "Account",
@@ -77,25 +77,6 @@
     },
     {
       "rank": 8,
-      "id": "183pr9DuHYgTwCI5OLCfk4",
-      "name": "BADDIES IN HOLLANDA",
-      "artists": [
-        "Issah",
-        "Frenna"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b27332324413978b5569d0d3d999"
-    },
-    {
-      "rank": 9,
-      "id": "70m2SuBHRCkxVpgqpXZPDk",
-      "name": "Sentire La Musica",
-      "artists": [
-        "Kid Yugi"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2733ab30d473a0720d4ba1337e8"
-    },
-    {
-      "rank": 10,
       "id": "0cnt8TurPDB0URgPEFPT39",
       "name": "EMANUELE E ANDREA (feat. Shiva)",
       "artists": [
@@ -105,16 +86,26 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f3a372869f049effdc61ccbf"
     },
     {
-      "rank": 11,
-      "id": "6ErRedGqcOC4HmUEfUneiY",
-      "name": "Dio Esiste",
+      "rank": 9,
+      "id": "183pr9DuHYgTwCI5OLCfk4",
+      "name": "BADDIES IN HOLLANDA",
       "artists": [
-        "Shiva"
+        "Issah",
+        "Frenna"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273106c24b2e7323189f68e8a4c"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b27332324413978b5569d0d3d999"
     },
     {
-      "rank": 12,
+      "rank": 10,
+      "id": "70m2SuBHRCkxVpgqpXZPDk",
+      "name": "Sentire La Musica",
+      "artists": [
+        "Kid Yugi"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2733ab30d473a0720d4ba1337e8"
+    },
+    {
+      "rank": 11,
       "id": "3CK6Hf2IXtwKVbr7ZdnLjF",
       "name": "Ti ricordi (feat. Ghali)",
       "artists": [
@@ -122,6 +113,15 @@
         "Ghali"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
+      "rank": 12,
+      "id": "6ErRedGqcOC4HmUEfUneiY",
+      "name": "Dio Esiste",
+      "artists": [
+        "Shiva"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273106c24b2e7323189f68e8a4c"
     },
     {
       "rank": 13,
@@ -222,17 +222,17 @@
     },
     {
       "rank": 4,
-      "id": "59ZjXKy0c97P7681qe7Tsq",
-      "name": "Issah",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb69d7f4097eaba5208166dd85"
-    },
-    {
-      "rank": 5,
       "id": "2K5nCggbhSZ00YCYP5qkZS",
       "name": "Shiva",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebaef53e971834894d112256a6"
+    },
+    {
+      "rank": 5,
+      "id": "59ZjXKy0c97P7681qe7Tsq",
+      "name": "Issah",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb69d7f4097eaba5208166dd85"
     },
     {
       "rank": 6,
@@ -327,20 +327,80 @@
     },
     {
       "rank": 19,
-      "id": "7F2utINZ6tSokSiZTQBE27",
-      "name": "Guè",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb899be5a068aff6bfea515de6"
-    },
-    {
-      "rank": 20,
       "id": "6JKLzRBKTJYf1Wko3cNr7P",
       "name": "Enzo Benz",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb8ae9b51e06ae01df8a815eba"
+    },
+    {
+      "rank": 20,
+      "id": "6PXiPeUVFrlaC1n8511ijT",
+      "name": "Side Baby",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb6b6b4eb857aba191a3c996e7"
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-04T06:51:09.837Z",
+      "id": "3yW1q3R4FglYD4dUs2JbCA",
+      "name": "Cose Nostalgiche",
+      "artists": [
+        "Sfera Ebbasta"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T06:51:06.368Z",
+      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
+      "name": "Victory Lap (feat. Shiva, Geolier)",
+      "artists": [
+        "Sfera Ebbasta",
+        "Shiva",
+        "Geolier"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T06:44:00.612Z",
+      "id": "1A19Rhn0eiTnzv5roFgXXU",
+      "name": "Account",
+      "artists": [
+        "Sfera Ebbasta"
+      ]
+    },
+    {
+      "played_at": "2026-12-04T06:01:50.240Z",
+      "id": "6WjDjQJ5JpUqPJpDCQmHqa",
+      "name": "MAYBACH",
+      "artists": [
+        "Sfera Ebbasta",
+        "Shiva"
+      ]
+    },
+    {
+      "played_at": "2026-12-03T22:47:07.275Z",
+      "id": "2hkyBDcleDMg7n8aiJGhNs",
+      "name": "081",
+      "artists": [
+        "Geolier"
+      ]
+    },
+    {
+      "played_at": "2026-12-03T22:46:55.628Z",
+      "id": "0cnt8TurPDB0URgPEFPT39",
+      "name": "EMANUELE E ANDREA (feat. Shiva)",
+      "artists": [
+        "Geolier",
+        "Shiva"
+      ]
+    },
+    {
+      "played_at": "2026-12-03T20:57:57.426Z",
+      "id": "1A19Rhn0eiTnzv5roFgXXU",
+      "name": "Account",
+      "artists": [
+        "Sfera Ebbasta"
+      ]
+    },
     {
       "played_at": "2026-12-03T19:22:23.030Z",
       "id": "7GMdUBnPCy8ttOJwxUW6HM",
@@ -701,68 +761,6 @@
     },
     {
       "played_at": "2026-12-01T21:34:05.277Z",
-      "id": "183pr9DuHYgTwCI5OLCfk4",
-      "name": "BADDIES IN HOLLANDA",
-      "artists": [
-        "Issah",
-        "Frenna"
-      ]
-    },
-    {
-      "played_at": "2026-12-01T21:29:40.515Z",
-      "id": "5YHHKmrMGrgPK1rnHS9Oag",
-      "name": "BADBAD",
-      "artists": [
-        "Noano",
-        "KM"
-      ]
-    },
-    {
-      "played_at": "2026-12-01T21:28:17.622Z",
-      "id": "183pr9DuHYgTwCI5OLCfk4",
-      "name": "BADDIES IN HOLLANDA",
-      "artists": [
-        "Issah",
-        "Frenna"
-      ]
-    },
-    {
-      "played_at": "2026-12-01T21:24:10.779Z",
-      "id": "0cnt8TurPDB0URgPEFPT39",
-      "name": "EMANUELE E ANDREA (feat. Shiva)",
-      "artists": [
-        "Geolier",
-        "Shiva"
-      ]
-    },
-    {
-      "played_at": "2026-12-01T19:14:18.039Z",
-      "id": "183pr9DuHYgTwCI5OLCfk4",
-      "name": "BADDIES IN HOLLANDA",
-      "artists": [
-        "Issah",
-        "Frenna"
-      ]
-    },
-    {
-      "played_at": "2026-12-01T18:16:48.956Z",
-      "id": "183pr9DuHYgTwCI5OLCfk4",
-      "name": "BADDIES IN HOLLANDA",
-      "artists": [
-        "Issah",
-        "Frenna"
-      ]
-    },
-    {
-      "played_at": "2026-12-01T17:01:48.054Z",
-      "id": "5Au3m4RuQEqeU0qFIUNySG",
-      "name": "druminatariaka instrumental - slowed",
-      "artists": [
-        "Vermont"
-      ]
-    },
-    {
-      "played_at": "2026-12-01T17:00:31.738Z",
       "id": "183pr9DuHYgTwCI5OLCfk4",
       "name": "BADDIES IN HOLLANDA",
       "artists": [
