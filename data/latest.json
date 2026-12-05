@@ -52,6 +52,15 @@
     },
     {
       "rank": 6,
+      "id": "1A19Rhn0eiTnzv5roFgXXU",
+      "name": "Account",
+      "artists": [
+        "Sfera Ebbasta"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
+      "rank": 7,
       "id": "4inV3hMxNSRxY2gE5FIVMO",
       "name": "Puglia Crime (feat. RRARI DAL TACCO, Young Hash, Darié Baby, Lil Parta, Scaccia, 9x21, LB GANG)",
       "artists": [
@@ -65,15 +74,6 @@
         "LB GANG"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b2733ab30d473a0720d4ba1337e8"
-    },
-    {
-      "rank": 7,
-      "id": "1A19Rhn0eiTnzv5roFgXXU",
-      "name": "Account",
-      "artists": [
-        "Sfera Ebbasta"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
       "rank": 8,
@@ -134,24 +134,6 @@
     },
     {
       "rank": 14,
-      "id": "1WM7v9ZYHlo8jGT8iObOhw",
-      "name": "Non guardarmi così",
-      "artists": [
-        "Sfera Ebbasta"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 15,
-      "id": "7IyygFpQSALMtRffTAeUY0",
-      "name": "Intro",
-      "artists": [
-        "Dark Polo Gang"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2732ff1775d322ed6aa03136b05"
-    },
-    {
-      "rank": 16,
       "id": "1QByOvEjCWw5rWd5NAlVev",
       "name": "BADDIE ANTHEM (feat. KM)",
       "artists": [
@@ -161,13 +143,31 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b27309849bc76ecb6892a748de45"
     },
     {
-      "rank": 17,
-      "id": "37bKz0WXO825gDz13cEznI",
-      "name": "Quanno Chiove - Remastered 2008",
+      "rank": 15,
+      "id": "1WM7v9ZYHlo8jGT8iObOhw",
+      "name": "Non guardarmi così",
       "artists": [
-        "Pino Daniele"
+        "Sfera Ebbasta"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273fd16324507e4dd4c6c042fa5"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
+      "rank": 16,
+      "id": "60D27jhVYy14SZDFRcDJza",
+      "name": "Paixão",
+      "artists": [
+        "Jul"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6"
+    },
+    {
+      "rank": 17,
+      "id": "7IyygFpQSALMtRffTAeUY0",
+      "name": "Intro",
+      "artists": [
+        "Dark Polo Gang"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2732ff1775d322ed6aa03136b05"
     },
     {
       "rank": 18,
@@ -229,17 +229,17 @@
     },
     {
       "rank": 5,
-      "id": "59ZjXKy0c97P7681qe7Tsq",
-      "name": "Issah",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb69d7f4097eaba5208166dd85"
-    },
-    {
-      "rank": 6,
       "id": "3IW7ScrzXmPvZhB27hmfgy",
       "name": "Jul",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebaa70253f73793a0ff061069e"
+    },
+    {
+      "rank": 6,
+      "id": "59ZjXKy0c97P7681qe7Tsq",
+      "name": "Issah",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb69d7f4097eaba5208166dd85"
     },
     {
       "rank": 7,
@@ -278,69 +278,191 @@
     },
     {
       "rank": 12,
-      "id": "1kWgYwcvWUeGX4wEJkyJx0",
-      "name": "333 Mob",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb17ee369efb8c549240f5e480"
-    },
-    {
-      "rank": 13,
       "id": "246dkjvS1zLTtiykXe5h60",
       "name": "Post Malone",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebe17c0aa1714a03d62b5ce4e0"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "2E6AK3UPEGCvjnzuygCh2h",
       "name": "Night Skinny",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eba6a802b96ae4b54be6d4a52c"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "2eFv7NVs8R6Go7msuqikeg",
       "name": "Pino Daniele",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb737aac9d78638bfc1caaec9d"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "3LvwPiJQJ0da0GurKMToV0",
       "name": "Baby Gang",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb8edcd3fe24d4d37ed6c7c3c0"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "5Otk4eRecMMbC5YR4Iliou",
       "name": "Le-one",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebfe8aee930a855dd6bd82f0da"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "6PsQc21YZU7WNfiODG69Qk",
       "name": "Tony Boy",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb547e327d5a093a1a8cc4c6a0"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "73VKEgMtKpysM3ITNxkXDa",
       "name": "NAVAI",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebdedb837ec0c127e1b791d5fe"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "0YPIovtLh5msFPFuCcn30R",
       "name": "CHO",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebef63d7f7a8ce23813d03cf39"
+    },
+    {
+      "rank": 20,
+      "id": "1KQJOTeIMbixtnSWY4sYs2",
+      "name": "Paky",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5ebef0a78f1dc275a720f44cd06"
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-05T16:33:33.415Z",
+      "id": "4p8U0Nls3dmfb25GuXKuTB",
+      "name": "ME LO MERITO",
+      "artists": [
+        "Don Pero"
+      ]
+    },
+    {
+      "played_at": "2026-12-05T16:31:28.386Z",
+      "id": "6HsjIddCDjQHW9GwIFLz22",
+      "name": "Acqua Santa",
+      "artists": [
+        "Shiva"
+      ]
+    },
+    {
+      "played_at": "2026-12-05T16:28:33.835Z",
+      "id": "1QByOvEjCWw5rWd5NAlVev",
+      "name": "BADDIE ANTHEM (feat. KM)",
+      "artists": [
+        "CHO",
+        "KM"
+      ]
+    },
+    {
+      "played_at": "2026-12-05T16:08:51.353Z",
+      "id": "2kdG9kVP1CnuX1oo7SOuyP",
+      "name": "Blem D'ovni",
+      "artists": [
+        "Jul"
+      ]
+    },
+    {
+      "played_at": "2026-12-05T16:07:54.162Z",
+      "id": "60D27jhVYy14SZDFRcDJza",
+      "name": "Paixão",
+      "artists": [
+        "Jul"
+      ]
+    },
+    {
+      "played_at": "2026-12-05T16:01:11.820Z",
+      "id": "1A19Rhn0eiTnzv5roFgXXU",
+      "name": "Account",
+      "artists": [
+        "Sfera Ebbasta"
+      ]
+    },
+    {
+      "played_at": "2026-12-05T14:33:59.821Z",
+      "id": "2PGcxFm284PpdW3xAbxt1h",
+      "name": "Purosangue",
+      "artists": [
+        "Sfera Ebbasta"
+      ]
+    },
+    {
+      "played_at": "2026-12-05T14:30:05.628Z",
+      "id": "60D27jhVYy14SZDFRcDJza",
+      "name": "Paixão",
+      "artists": [
+        "Jul"
+      ]
+    },
+    {
+      "played_at": "2026-12-05T14:26:35.931Z",
+      "id": "6HsjIddCDjQHW9GwIFLz22",
+      "name": "Acqua Santa",
+      "artists": [
+        "Shiva"
+      ]
+    },
+    {
+      "played_at": "2026-12-05T10:38:44.716Z",
+      "id": "4p8U0Nls3dmfb25GuXKuTB",
+      "name": "ME LO MERITO",
+      "artists": [
+        "Don Pero"
+      ]
+    },
+    {
+      "played_at": "2026-12-05T10:28:26.905Z",
+      "id": "4p8U0Nls3dmfb25GuXKuTB",
+      "name": "ME LO MERITO",
+      "artists": [
+        "Don Pero"
+      ]
+    },
+    {
+      "played_at": "2026-12-05T10:26:32.962Z",
+      "id": "5YHHKmrMGrgPK1rnHS9Oag",
+      "name": "BADBAD",
+      "artists": [
+        "Noano",
+        "KM"
+      ]
+    },
+    {
+      "played_at": "2026-12-05T10:21:51.782Z",
+      "id": "4p8U0Nls3dmfb25GuXKuTB",
+      "name": "ME LO MERITO",
+      "artists": [
+        "Don Pero"
+      ]
+    },
+    {
+      "played_at": "2026-12-05T10:08:37.094Z",
+      "id": "60D27jhVYy14SZDFRcDJza",
+      "name": "Paixão",
+      "artists": [
+        "Jul"
+      ]
+    },
+    {
+      "played_at": "2026-12-05T09:10:20.308Z",
+      "id": "4p8U0Nls3dmfb25GuXKuTB",
+      "name": "ME LO MERITO",
+      "artists": [
+        "Don Pero"
+      ]
+    },
     {
       "played_at": "2026-12-04T21:20:11.585Z",
       "id": "7nqJQMU9Q9fBI7CV2ynnPw",
@@ -636,134 +758,6 @@
       "name": "Ti soffro",
       "artists": [
         "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-02T17:55:51.495Z",
-      "id": "1A19Rhn0eiTnzv5roFgXXU",
-      "name": "Account",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-02T17:51:04.348Z",
-      "id": "2PGcxFm284PpdW3xAbxt1h",
-      "name": "Purosangue",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-02T07:42:21.408Z",
-      "id": "0goer5e8B6SJaTV2B51k6f",
-      "name": "La bandite",
-      "artists": [
-        "Jul"
-      ]
-    },
-    {
-      "played_at": "2026-12-02T07:33:26.558Z",
-      "id": "0ysMVMC3z0atSIfNUOhSO8",
-      "name": "TUTT OFF",
-      "artists": [
-        "Songop",
-        "UNDICI"
-      ]
-    },
-    {
-      "played_at": "2026-12-02T07:09:21.481Z",
-      "id": "6btWaIRrLQ6iZ9oLqQK1n0",
-      "name": "February Stories",
-      "artists": [
-        "KM",
-        "Jandro"
-      ]
-    },
-    {
-      "played_at": "2026-12-02T07:08:46.041Z",
-      "id": "1QByOvEjCWw5rWd5NAlVev",
-      "name": "BADDIE ANTHEM (feat. KM)",
-      "artists": [
-        "CHO",
-        "KM"
-      ]
-    },
-    {
-      "played_at": "2026-12-02T07:03:59.328Z",
-      "id": "3yW1q3R4FglYD4dUs2JbCA",
-      "name": "Cose Nostalgiche",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-02T07:00:31.134Z",
-      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
-      "name": "Victory Lap (feat. Shiva, Geolier)",
-      "artists": [
-        "Sfera Ebbasta",
-        "Shiva",
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-02T06:54:02.761Z",
-      "id": "1A19Rhn0eiTnzv5roFgXXU",
-      "name": "Account",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-02T06:51:16.592Z",
-      "id": "1WM7v9ZYHlo8jGT8iObOhw",
-      "name": "Non guardarmi così",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-01T22:51:24.128Z",
-      "id": "183pr9DuHYgTwCI5OLCfk4",
-      "name": "BADDIES IN HOLLANDA",
-      "artists": [
-        "Issah",
-        "Frenna"
-      ]
-    },
-    {
-      "played_at": "2026-12-01T22:24:39.328Z",
-      "id": "4evJIYYUEkRkh2KpJJTqyo",
-      "name": "ZIGGO DOME",
-      "artists": [
-        "CHO"
-      ]
-    },
-    {
-      "played_at": "2026-12-01T22:24:02.772Z",
-      "id": "1QByOvEjCWw5rWd5NAlVev",
-      "name": "BADDIE ANTHEM (feat. KM)",
-      "artists": [
-        "CHO",
-        "KM"
-      ]
-    },
-    {
-      "played_at": "2026-12-01T22:20:33.373Z",
-      "id": "183pr9DuHYgTwCI5OLCfk4",
-      "name": "BADDIES IN HOLLANDA",
-      "artists": [
-        "Issah",
-        "Frenna"
-      ]
-    },
-    {
-      "played_at": "2026-12-01T22:17:37.715Z",
-      "id": "2N9jraYTPpaGYXTtaLksrR",
-      "name": "UN RICCO E UN POVERO",
-      "artists": [
-        "Geolier"
       ]
     }
   ]
