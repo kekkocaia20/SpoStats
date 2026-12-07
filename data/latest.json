@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "top_tracks": [
     {
       "rank": 1,
@@ -144,21 +144,21 @@
     },
     {
       "rank": 15,
-      "id": "6ErRedGqcOC4HmUEfUneiY",
-      "name": "Dio Esiste",
-      "artists": [
-        "Shiva"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273106c24b2e7323189f68e8a4c"
-    },
-    {
-      "rank": 16,
       "id": "60D27jhVYy14SZDFRcDJza",
       "name": "Paixão",
       "artists": [
         "Jul"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6"
+    },
+    {
+      "rank": 16,
+      "id": "6ErRedGqcOC4HmUEfUneiY",
+      "name": "Dio Esiste",
+      "artists": [
+        "Shiva"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273106c24b2e7323189f68e8a4c"
     },
     {
       "rank": 17,
@@ -222,24 +222,24 @@
     },
     {
       "rank": 4,
-      "id": "2K5nCggbhSZ00YCYP5qkZS",
-      "name": "Shiva",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebaef53e971834894d112256a6"
-    },
-    {
-      "rank": 5,
       "id": "3IW7ScrzXmPvZhB27hmfgy",
       "name": "Jul",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebaa70253f73793a0ff061069e"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "59ZjXKy0c97P7681qe7Tsq",
       "name": "Issah",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb69d7f4097eaba5208166dd85"
+    },
+    {
+      "rank": 6,
+      "id": "2K5nCggbhSZ00YCYP5qkZS",
+      "name": "Shiva",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5ebaef53e971834894d112256a6"
     },
     {
       "rank": 7,
@@ -271,76 +271,93 @@
     },
     {
       "rank": 11,
-      "id": "1NHdROm8HLgfbar8uCIZGk",
-      "name": "Skinny",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb9764054abd283d8431a59814"
-    },
-    {
-      "rank": 12,
       "id": "246dkjvS1zLTtiykXe5h60",
       "name": "Post Malone",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebe17c0aa1714a03d62b5ce4e0"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "id": "2E6AK3UPEGCvjnzuygCh2h",
       "name": "Night Skinny",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eba6a802b96ae4b54be6d4a52c"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "3LvwPiJQJ0da0GurKMToV0",
       "name": "Baby Gang",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb8edcd3fe24d4d37ed6c7c3c0"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "5Otk4eRecMMbC5YR4Iliou",
       "name": "Le-one",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebfe8aee930a855dd6bd82f0da"
     },
     {
-      "rank": 16,
-      "id": "6PsQc21YZU7WNfiODG69Qk",
-      "name": "Tony Boy",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb547e327d5a093a1a8cc4c6a0"
-    },
-    {
-      "rank": 17,
+      "rank": 15,
       "id": "73VKEgMtKpysM3ITNxkXDa",
       "name": "NAVAI",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebdedb837ec0c127e1b791d5fe"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "id": "0YPIovtLh5msFPFuCcn30R",
       "name": "CHO",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebef63d7f7a8ce23813d03cf39"
     },
     {
-      "rank": 19,
+      "rank": 17,
       "id": "1KQJOTeIMbixtnSWY4sYs2",
       "name": "Paky",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebef0a78f1dc275a720f44cd06"
     },
     {
-      "rank": 20,
+      "rank": 18,
+      "id": "1NHdROm8HLgfbar8uCIZGk",
+      "name": "Skinny",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb9764054abd283d8431a59814"
+    },
+    {
+      "rank": 19,
       "id": "1kWgYwcvWUeGX4wEJkyJx0",
       "name": "333 Mob",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb17ee369efb8c549240f5e480"
+    },
+    {
+      "rank": 20,
+      "id": "6JKLzRBKTJYf1Wko3cNr7P",
+      "name": "Enzo Benz",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb8ae9b51e06ae01df8a815eba"
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-06T22:35:23.325Z",
+      "id": "5YHHKmrMGrgPK1rnHS9Oag",
+      "name": "BADBAD",
+      "artists": [
+        "Noano",
+        "KM"
+      ]
+    },
+    {
+      "played_at": "2026-12-06T22:09:21.695Z",
+      "id": "1ZjXB8zCroH0K2D3HS3KYr",
+      "name": "Dal Dolore",
+      "artists": [
+        "DAYTONA KK"
+      ]
+    },
     {
       "played_at": "2026-12-06T15:17:59.913Z",
       "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
@@ -741,23 +758,6 @@
       "name": "Account",
       "artists": [
         "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-04T06:01:50.240Z",
-      "id": "6WjDjQJ5JpUqPJpDCQmHqa",
-      "name": "MAYBACH",
-      "artists": [
-        "Sfera Ebbasta",
-        "Shiva"
-      ]
-    },
-    {
-      "played_at": "2026-12-03T22:47:07.275Z",
-      "id": "2hkyBDcleDMg7n8aiJGhNs",
-      "name": "081",
-      "artists": [
-        "Geolier"
       ]
     }
   ]
