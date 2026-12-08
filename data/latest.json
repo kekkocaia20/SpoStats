@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "top_tracks": [
     {
       "rank": 1,
@@ -22,15 +22,6 @@
     },
     {
       "rank": 3,
-      "id": "3yW1q3R4FglYD4dUs2JbCA",
-      "name": "Cose Nostalgiche",
-      "artists": [
-        "Sfera Ebbasta"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 4,
       "id": "1A19Rhn0eiTnzv5roFgXXU",
       "name": "Account",
       "artists": [
@@ -39,17 +30,16 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
-      "rank": 5,
-      "id": "1LHbF996avQGbmZJ6EPhsT",
-      "name": "Vice City (feat. Gemitaiz)",
+      "rank": 4,
+      "id": "3yW1q3R4FglYD4dUs2JbCA",
+      "name": "Cose Nostalgiche",
       "artists": [
-        "Lele Blade",
-        "Gemitaiz"
+        "Sfera Ebbasta"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2735d3b4100a66a7ab18fcc3a03"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
       "name": "Victory Lap (feat. Shiva, Geolier)",
       "artists": [
@@ -58,6 +48,16 @@
         "Geolier"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
+      "rank": 6,
+      "id": "1LHbF996avQGbmZJ6EPhsT",
+      "name": "Vice City (feat. Gemitaiz)",
+      "artists": [
+        "Lele Blade",
+        "Gemitaiz"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2735d3b4100a66a7ab18fcc3a03"
     },
     {
       "rank": 7,
@@ -87,16 +87,6 @@
     },
     {
       "rank": 9,
-      "id": "0cnt8TurPDB0URgPEFPT39",
-      "name": "EMANUELE E ANDREA (feat. Shiva)",
-      "artists": [
-        "Geolier",
-        "Shiva"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f3a372869f049effdc61ccbf"
-    },
-    {
-      "rank": 10,
       "id": "3CK6Hf2IXtwKVbr7ZdnLjF",
       "name": "Ti ricordi (feat. Ghali)",
       "artists": [
@@ -106,22 +96,32 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
-      "rank": 11,
-      "id": "70m2SuBHRCkxVpgqpXZPDk",
-      "name": "Sentire La Musica",
+      "rank": 10,
+      "id": "0cnt8TurPDB0URgPEFPT39",
+      "name": "EMANUELE E ANDREA (feat. Shiva)",
       "artists": [
-        "Kid Yugi"
+        "Geolier",
+        "Shiva"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2733ab30d473a0720d4ba1337e8"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f3a372869f049effdc61ccbf"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "5enru95abMUdvoZGqaWqjL",
       "name": "800 cv",
       "artists": [
         "Sfera Ebbasta"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
+      "rank": 12,
+      "id": "60D27jhVYy14SZDFRcDJza",
+      "name": "Paixão",
+      "artists": [
+        "Jul"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6"
     },
     {
       "rank": 13,
@@ -144,24 +144,15 @@
     },
     {
       "rank": 15,
-      "id": "60D27jhVYy14SZDFRcDJza",
-      "name": "Paixão",
+      "id": "70m2SuBHRCkxVpgqpXZPDk",
+      "name": "Sentire La Musica",
       "artists": [
-        "Jul"
+        "Kid Yugi"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2733ab30d473a0720d4ba1337e8"
     },
     {
       "rank": 16,
-      "id": "6ErRedGqcOC4HmUEfUneiY",
-      "name": "Dio Esiste",
-      "artists": [
-        "Shiva"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273106c24b2e7323189f68e8a4c"
-    },
-    {
-      "rank": 17,
       "id": "7IyygFpQSALMtRffTAeUY0",
       "name": "Intro",
       "artists": [
@@ -170,7 +161,25 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2732ff1775d322ed6aa03136b05"
     },
     {
+      "rank": 17,
+      "id": "6ErRedGqcOC4HmUEfUneiY",
+      "name": "Dio Esiste",
+      "artists": [
+        "Shiva"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273106c24b2e7323189f68e8a4c"
+    },
+    {
       "rank": 18,
+      "id": "6HsjIddCDjQHW9GwIFLz22",
+      "name": "Acqua Santa",
+      "artists": [
+        "Shiva"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273bf0ba366b35b3a29f74c8c18"
+    },
+    {
+      "rank": 19,
       "id": "0ALE0y4tBQCkgRIw9GRUmd",
       "name": "Ti soffro",
       "artists": [
@@ -179,7 +188,7 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": "3QiRgLsRUWrErKPrWiD3NS",
       "name": "Moonlight (feat. Tony Boy)",
       "artists": [
@@ -187,15 +196,6 @@
         "Tony Boy"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 20,
-      "id": "6Tg8QGmtEvqx0z5OQO7i2H",
-      "name": "Cattiva",
-      "artists": [
-        "Luciano Caldore"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2739e35473d74a3324c706a8018"
     }
   ],
   "top_artists": [
@@ -236,17 +236,17 @@
     },
     {
       "rank": 6,
-      "id": "2K5nCggbhSZ00YCYP5qkZS",
-      "name": "Shiva",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebaef53e971834894d112256a6"
-    },
-    {
-      "rank": 7,
       "id": "5eDdy8QxB47JsLASK2FI1m",
       "name": "Noano",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb43e2f3717c792fba5101f53f"
+    },
+    {
+      "rank": 7,
+      "id": "2K5nCggbhSZ00YCYP5qkZS",
+      "name": "Shiva",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5ebaef53e971834894d112256a6"
     },
     {
       "rank": 8,
@@ -334,13 +334,84 @@
     },
     {
       "rank": 20,
-      "id": "6JKLzRBKTJYf1Wko3cNr7P",
-      "name": "Enzo Benz",
+      "id": "5027tm2USoMfZicCl3mYFw",
+      "name": "DAYTONA KK",
       "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb8ae9b51e06ae01df8a815eba"
+      "image": "https://i.scdn.co/image/ab6761610000e5eb6ada84c8c7f5334fbaa3d204"
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-07T16:37:44.886Z",
+      "id": "1gtz4eIrhEqivOZuvyPUzG",
+      "name": "Space Jam",
+      "artists": [
+        "Jordan",
+        "LT",
+        "BLOODGANG BLDG"
+      ]
+    },
+    {
+      "played_at": "2026-12-07T16:36:51.768Z",
+      "id": "37N2vfNKVAfGWLIkQk3qii",
+      "name": "Oltre Un Buco",
+      "artists": [
+        "DAYTONA KK",
+        "Beak On The Night"
+      ]
+    },
+    {
+      "played_at": "2026-12-07T16:27:26.879Z",
+      "id": "3yW1q3R4FglYD4dUs2JbCA",
+      "name": "Cose Nostalgiche",
+      "artists": [
+        "Sfera Ebbasta"
+      ]
+    },
+    {
+      "played_at": "2026-12-07T16:18:05.176Z",
+      "id": "1A19Rhn0eiTnzv5roFgXXU",
+      "name": "Account",
+      "artists": [
+        "Sfera Ebbasta"
+      ]
+    },
+    {
+      "played_at": "2026-12-07T07:49:19.693Z",
+      "id": "6DTu0HtugThzFMIyuP2Xhr",
+      "name": "Ik Heb Je (met Henkie T & Yssi SB)",
+      "artists": [
+        "Idaly",
+        "Henkie T",
+        "Yssi SB"
+      ]
+    },
+    {
+      "played_at": "2026-12-07T07:48:32.801Z",
+      "id": "1b6G5YNi5akoOpwlqnulH8",
+      "name": "Damage",
+      "artists": [
+        "Noano",
+        "Ronnie Flex"
+      ]
+    },
+    {
+      "played_at": "2026-12-07T07:38:58.898Z",
+      "id": "60D27jhVYy14SZDFRcDJza",
+      "name": "Paixão",
+      "artists": [
+        "Jul"
+      ]
+    },
+    {
+      "played_at": "2026-12-07T07:32:08.882Z",
+      "id": "5YHHKmrMGrgPK1rnHS9Oag",
+      "name": "BADBAD",
+      "artists": [
+        "Noano",
+        "KM"
+      ]
+    },
     {
       "played_at": "2026-12-06T22:35:23.325Z",
       "id": "5YHHKmrMGrgPK1rnHS9Oag",
@@ -688,76 +759,6 @@
       "name": "ALLO MAMA",
       "artists": [
         "Issah"
-      ]
-    },
-    {
-      "played_at": "2026-12-04T17:09:55.261Z",
-      "id": "1A19Rhn0eiTnzv5roFgXXU",
-      "name": "Account",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-04T17:05:57.426Z",
-      "id": "1QByOvEjCWw5rWd5NAlVev",
-      "name": "BADDIE ANTHEM (feat. KM)",
-      "artists": [
-        "CHO",
-        "KM"
-      ]
-    },
-    {
-      "played_at": "2026-12-04T16:45:29.906Z",
-      "id": "5YHHKmrMGrgPK1rnHS9Oag",
-      "name": "BADBAD",
-      "artists": [
-        "Noano",
-        "KM"
-      ]
-    },
-    {
-      "played_at": "2026-12-04T16:43:03.612Z",
-      "id": "3PZ5mxb19denUmoHHpMipx",
-      "name": "Ewa Safi",
-      "artists": [
-        "Noano",
-        "Lil Kleine"
-      ]
-    },
-    {
-      "played_at": "2026-12-04T07:45:14.839Z",
-      "id": "3PZ5mxb19denUmoHHpMipx",
-      "name": "Ewa Safi",
-      "artists": [
-        "Noano",
-        "Lil Kleine"
-      ]
-    },
-    {
-      "played_at": "2026-12-04T06:51:09.837Z",
-      "id": "3yW1q3R4FglYD4dUs2JbCA",
-      "name": "Cose Nostalgiche",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-04T06:51:06.368Z",
-      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
-      "name": "Victory Lap (feat. Shiva, Geolier)",
-      "artists": [
-        "Sfera Ebbasta",
-        "Shiva",
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-04T06:44:00.612Z",
-      "id": "1A19Rhn0eiTnzv5roFgXXU",
-      "name": "Account",
-      "artists": [
-        "Sfera Ebbasta"
       ]
     }
   ]
