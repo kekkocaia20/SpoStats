@@ -51,6 +51,45 @@
     },
     {
       "rank": 6,
+      "id": "183pr9DuHYgTwCI5OLCfk4",
+      "name": "BADDIES IN HOLLANDA",
+      "artists": [
+        "Issah",
+        "Frenna"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b27332324413978b5569d0d3d999"
+    },
+    {
+      "rank": 7,
+      "id": "3CK6Hf2IXtwKVbr7ZdnLjF",
+      "name": "Ti ricordi (feat. Ghali)",
+      "artists": [
+        "Sfera Ebbasta",
+        "Ghali"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
+      "rank": 8,
+      "id": "60D27jhVYy14SZDFRcDJza",
+      "name": "Paixão",
+      "artists": [
+        "Jul"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6"
+    },
+    {
+      "rank": 9,
+      "id": "0cnt8TurPDB0URgPEFPT39",
+      "name": "EMANUELE E ANDREA (feat. Shiva)",
+      "artists": [
+        "Geolier",
+        "Shiva"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f3a372869f049effdc61ccbf"
+    },
+    {
+      "rank": 10,
       "id": "1LHbF996avQGbmZJ6EPhsT",
       "name": "Vice City (feat. Gemitaiz)",
       "artists": [
@@ -60,7 +99,7 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2735d3b4100a66a7ab18fcc3a03"
     },
     {
-      "rank": 7,
+      "rank": 11,
       "id": "4inV3hMxNSRxY2gE5FIVMO",
       "name": "Puglia Crime (feat. RRARI DAL TACCO, Young Hash, Darié Baby, Lil Parta, Scaccia, 9x21, LB GANG)",
       "artists": [
@@ -76,52 +115,13 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2733ab30d473a0720d4ba1337e8"
     },
     {
-      "rank": 8,
-      "id": "183pr9DuHYgTwCI5OLCfk4",
-      "name": "BADDIES IN HOLLANDA",
-      "artists": [
-        "Issah",
-        "Frenna"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b27332324413978b5569d0d3d999"
-    },
-    {
-      "rank": 9,
-      "id": "3CK6Hf2IXtwKVbr7ZdnLjF",
-      "name": "Ti ricordi (feat. Ghali)",
-      "artists": [
-        "Sfera Ebbasta",
-        "Ghali"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 10,
-      "id": "0cnt8TurPDB0URgPEFPT39",
-      "name": "EMANUELE E ANDREA (feat. Shiva)",
-      "artists": [
-        "Geolier",
-        "Shiva"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f3a372869f049effdc61ccbf"
-    },
-    {
-      "rank": 11,
+      "rank": 12,
       "id": "5enru95abMUdvoZGqaWqjL",
       "name": "800 cv",
       "artists": [
         "Sfera Ebbasta"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 12,
-      "id": "60D27jhVYy14SZDFRcDJza",
-      "name": "Paixão",
-      "artists": [
-        "Jul"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6"
     },
     {
       "rank": 13,
@@ -144,12 +144,12 @@
     },
     {
       "rank": 15,
-      "id": "70m2SuBHRCkxVpgqpXZPDk",
-      "name": "Sentire La Musica",
+      "id": "6HsjIddCDjQHW9GwIFLz22",
+      "name": "Acqua Santa",
       "artists": [
-        "Kid Yugi"
+        "Shiva"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2733ab30d473a0720d4ba1337e8"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273bf0ba366b35b3a29f74c8c18"
     },
     {
       "rank": 16,
@@ -162,24 +162,6 @@
     },
     {
       "rank": 17,
-      "id": "6ErRedGqcOC4HmUEfUneiY",
-      "name": "Dio Esiste",
-      "artists": [
-        "Shiva"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273106c24b2e7323189f68e8a4c"
-    },
-    {
-      "rank": 18,
-      "id": "6HsjIddCDjQHW9GwIFLz22",
-      "name": "Acqua Santa",
-      "artists": [
-        "Shiva"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273bf0ba366b35b3a29f74c8c18"
-    },
-    {
-      "rank": 19,
       "id": "0ALE0y4tBQCkgRIw9GRUmd",
       "name": "Ti soffro",
       "artists": [
@@ -188,7 +170,7 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "id": "3QiRgLsRUWrErKPrWiD3NS",
       "name": "Moonlight (feat. Tony Boy)",
       "artists": [
@@ -196,6 +178,24 @@
         "Tony Boy"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
+      "rank": 19,
+      "id": "6Tg8QGmtEvqx0z5OQO7i2H",
+      "name": "Cattiva",
+      "artists": [
+        "Luciano Caldore"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2739e35473d74a3324c706a8018"
+    },
+    {
+      "rank": 20,
+      "id": "70m2SuBHRCkxVpgqpXZPDk",
+      "name": "Sentire La Musica",
+      "artists": [
+        "Kid Yugi"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2733ab30d473a0720d4ba1337e8"
     }
   ],
   "top_artists": [
@@ -278,17 +278,17 @@
     },
     {
       "rank": 12,
-      "id": "2E6AK3UPEGCvjnzuygCh2h",
-      "name": "Night Skinny",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eba6a802b96ae4b54be6d4a52c"
-    },
-    {
-      "rank": 13,
       "id": "3LvwPiJQJ0da0GurKMToV0",
       "name": "Baby Gang",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb8edcd3fe24d4d37ed6c7c3c0"
+    },
+    {
+      "rank": 13,
+      "id": "5027tm2USoMfZicCl3mYFw",
+      "name": "DAYTONA KK",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb6ada84c8c7f5334fbaa3d204"
     },
     {
       "rank": 14,
@@ -309,7 +309,7 @@
       "id": "0YPIovtLh5msFPFuCcn30R",
       "name": "CHO",
       "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebef63d7f7a8ce23813d03cf39"
+      "image": "https://i.scdn.co/image/ab6761610000e5ebfdb752f11d7c8ed3cf4dbc8a"
     },
     {
       "rank": 17,
@@ -334,13 +334,56 @@
     },
     {
       "rank": 20,
-      "id": "5027tm2USoMfZicCl3mYFw",
-      "name": "DAYTONA KK",
+      "id": "2E6AK3UPEGCvjnzuygCh2h",
+      "name": "Night Skinny",
       "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb6ada84c8c7f5334fbaa3d204"
+      "image": "https://i.scdn.co/image/ab6761610000e5eba6a802b96ae4b54be6d4a52c"
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-08T16:54:50.528Z",
+      "id": "1ZjXB8zCroH0K2D3HS3KYr",
+      "name": "Dal Dolore",
+      "artists": [
+        "DAYTONA KK"
+      ]
+    },
+    {
+      "played_at": "2026-12-08T16:49:55.938Z",
+      "id": "60D27jhVYy14SZDFRcDJza",
+      "name": "Paixão",
+      "artists": [
+        "Jul"
+      ]
+    },
+    {
+      "played_at": "2026-12-08T16:46:23.417Z",
+      "id": "712G0Lkp4byRpcvBCbpmeP",
+      "name": "D&G",
+      "artists": [
+        "DAYTONA KK",
+        "GOLDIE KK",
+        "Beak On The Night"
+      ]
+    },
+    {
+      "played_at": "2026-12-08T16:42:43.547Z",
+      "id": "6HsjIddCDjQHW9GwIFLz22",
+      "name": "Acqua Santa",
+      "artists": [
+        "Shiva"
+      ]
+    },
+    {
+      "played_at": "2026-12-08T16:01:20.475Z",
+      "id": "2ilhPSxiJ5JpoCf5oHHaae",
+      "name": "Hello",
+      "artists": [
+        "Ronnie Boy",
+        "VERI"
+      ]
+    },
     {
       "played_at": "2026-12-07T16:37:44.886Z",
       "id": "1gtz4eIrhEqivOZuvyPUzG",
@@ -719,46 +762,6 @@
       "name": "Au bout de mes rêves",
       "artists": [
         "Jul"
-      ]
-    },
-    {
-      "played_at": "2026-12-04T21:20:08.098Z",
-      "id": "60D27jhVYy14SZDFRcDJza",
-      "name": "Paixão",
-      "artists": [
-        "Jul"
-      ]
-    },
-    {
-      "played_at": "2026-12-04T21:10:28.478Z",
-      "id": "60D27jhVYy14SZDFRcDJza",
-      "name": "Paixão",
-      "artists": [
-        "Jul"
-      ]
-    },
-    {
-      "played_at": "2026-12-04T21:09:53.241Z",
-      "id": "0ZUEo09IOjb22QvBk6ih22",
-      "name": "Cœur blanc",
-      "artists": [
-        "Jul"
-      ]
-    },
-    {
-      "played_at": "2026-12-04T21:04:06.761Z",
-      "id": "60D27jhVYy14SZDFRcDJza",
-      "name": "Paixão",
-      "artists": [
-        "Jul"
-      ]
-    },
-    {
-      "played_at": "2026-12-04T17:27:14.924Z",
-      "id": "5a49lsariASrXiujZcLC6j",
-      "name": "ALLO MAMA",
-      "artists": [
-        "Issah"
       ]
     }
   ]
