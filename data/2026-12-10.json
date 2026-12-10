@@ -118,6 +118,24 @@
     },
     {
       "rank": 13,
+      "id": "6HsjIddCDjQHW9GwIFLz22",
+      "name": "Acqua Santa",
+      "artists": [
+        "Shiva"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273bf0ba366b35b3a29f74c8c18"
+    },
+    {
+      "rank": 14,
+      "id": "1ZjXB8zCroH0K2D3HS3KYr",
+      "name": "Dal Dolore",
+      "artists": [
+        "DAYTONA KK"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b27307bcf71fd7d0e7139ef9a267"
+    },
+    {
+      "rank": 15,
       "id": "4inV3hMxNSRxY2gE5FIVMO",
       "name": "Puglia Crime (feat. RRARI DAL TACCO, Young Hash, Darié Baby, Lil Parta, Scaccia, 9x21, LB GANG)",
       "artists": [
@@ -131,24 +149,6 @@
         "LB GANG"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b2733ab30d473a0720d4ba1337e8"
-    },
-    {
-      "rank": 14,
-      "id": "6HsjIddCDjQHW9GwIFLz22",
-      "name": "Acqua Santa",
-      "artists": [
-        "Shiva"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273bf0ba366b35b3a29f74c8c18"
-    },
-    {
-      "rank": 15,
-      "id": "1ZjXB8zCroH0K2D3HS3KYr",
-      "name": "Dal Dolore",
-      "artists": [
-        "DAYTONA KK"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b27307bcf71fd7d0e7139ef9a267"
     },
     {
       "rank": 16,
@@ -340,6 +340,66 @@
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-10T16:51:05.064Z",
+      "id": "5eRy8OYaPS3XB5DCzDolks",
+      "name": "Così Non Va Bene (feat. Nerissima Serpe)",
+      "artists": [
+        "Faneto",
+        "Nerissima Serpe"
+      ]
+    },
+    {
+      "played_at": "2026-12-10T16:50:48.580Z",
+      "id": "1WM7v9ZYHlo8jGT8iObOhw",
+      "name": "Non guardarmi così",
+      "artists": [
+        "Sfera Ebbasta"
+      ]
+    },
+    {
+      "played_at": "2026-12-10T16:39:34.287Z",
+      "id": "2PGcxFm284PpdW3xAbxt1h",
+      "name": "Purosangue",
+      "artists": [
+        "Sfera Ebbasta"
+      ]
+    },
+    {
+      "played_at": "2026-12-10T16:26:00.807Z",
+      "id": "1ZjXB8zCroH0K2D3HS3KYr",
+      "name": "Dal Dolore",
+      "artists": [
+        "DAYTONA KK"
+      ]
+    },
+    {
+      "played_at": "2026-12-10T12:14:05.869Z",
+      "id": "4ULXYMW5DDcNxcRdTVfqVc",
+      "name": "CARRARA (feat. Simba La Rue)",
+      "artists": [
+        "Tony Effe",
+        "Simba La Rue"
+      ]
+    },
+    {
+      "played_at": "2026-12-10T07:51:52.326Z",
+      "id": "2zF0YIYxqN0sABf2Ovj5B2",
+      "name": "Pretty Woman",
+      "artists": [
+        "Luciano",
+        "Shiva"
+      ]
+    },
+    {
+      "played_at": "2026-12-10T07:51:11.623Z",
+      "id": "0cnt8TurPDB0URgPEFPT39",
+      "name": "EMANUELE E ANDREA (feat. Shiva)",
+      "artists": [
+        "Geolier",
+        "Shiva"
+      ]
+    },
     {
       "played_at": "2026-12-09T21:04:37.896Z",
       "id": "1A19Rhn0eiTnzv5roFgXXU",
@@ -712,67 +772,6 @@
       "name": "Cose Nostalgiche",
       "artists": [
         "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-07T16:18:05.176Z",
-      "id": "1A19Rhn0eiTnzv5roFgXXU",
-      "name": "Account",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-07T07:49:19.693Z",
-      "id": "6DTu0HtugThzFMIyuP2Xhr",
-      "name": "Ik Heb Je (met Henkie T & Yssi SB)",
-      "artists": [
-        "Idaly",
-        "Henkie T",
-        "Yssi SB"
-      ]
-    },
-    {
-      "played_at": "2026-12-07T07:48:32.801Z",
-      "id": "1b6G5YNi5akoOpwlqnulH8",
-      "name": "Damage",
-      "artists": [
-        "Noano",
-        "Ronnie Flex"
-      ]
-    },
-    {
-      "played_at": "2026-12-07T07:38:58.898Z",
-      "id": "60D27jhVYy14SZDFRcDJza",
-      "name": "Paixão",
-      "artists": [
-        "Jul"
-      ]
-    },
-    {
-      "played_at": "2026-12-07T07:32:08.882Z",
-      "id": "5YHHKmrMGrgPK1rnHS9Oag",
-      "name": "BADBAD",
-      "artists": [
-        "Noano",
-        "KM"
-      ]
-    },
-    {
-      "played_at": "2026-12-06T22:35:23.325Z",
-      "id": "5YHHKmrMGrgPK1rnHS9Oag",
-      "name": "BADBAD",
-      "artists": [
-        "Noano",
-        "KM"
-      ]
-    },
-    {
-      "played_at": "2026-12-06T22:09:21.695Z",
-      "id": "1ZjXB8zCroH0K2D3HS3KYr",
-      "name": "Dal Dolore",
-      "artists": [
-        "DAYTONA KK"
       ]
     }
   ]
