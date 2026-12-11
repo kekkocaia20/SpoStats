@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "top_tracks": [
     {
       "rank": 1,
@@ -340,6 +340,17 @@
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-11T00:24:24.391Z",
+      "id": "65mFtMgnv4Utz3sCipiGh6",
+      "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
+      "artists": [
+        "Night Skinny",
+        "Artie 5ive",
+        "Guè",
+        "Jake La Furia"
+      ]
+    },
     {
       "played_at": "2026-12-10T16:51:05.064Z",
       "id": "5eRy8OYaPS3XB5DCzDolks",
@@ -764,14 +775,6 @@
       "artists": [
         "DAYTONA KK",
         "Beak On The Night"
-      ]
-    },
-    {
-      "played_at": "2026-12-07T16:27:26.879Z",
-      "id": "3yW1q3R4FglYD4dUs2JbCA",
-      "name": "Cose Nostalgiche",
-      "artists": [
-        "Sfera Ebbasta"
       ]
     }
   ]
