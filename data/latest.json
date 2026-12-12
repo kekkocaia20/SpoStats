@@ -12,6 +12,15 @@
     },
     {
       "rank": 2,
+      "id": "1A19Rhn0eiTnzv5roFgXXU",
+      "name": "Account",
+      "artists": [
+        "Sfera Ebbasta"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
+      "rank": 3,
       "id": "5YHHKmrMGrgPK1rnHS9Oag",
       "name": "BADBAD",
       "artists": [
@@ -19,15 +28,6 @@
         "KM"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273070593ccbe5c81e1e16aa73f"
-    },
-    {
-      "rank": 3,
-      "id": "1A19Rhn0eiTnzv5roFgXXU",
-      "name": "Account",
-      "artists": [
-        "Sfera Ebbasta"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
       "rank": 4,
@@ -164,6 +164,24 @@
     },
     {
       "rank": 18,
+      "id": "4p8U0Nls3dmfb25GuXKuTB",
+      "name": "ME LO MERITO",
+      "artists": [
+        "Don Pero"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2739083b31ffc094cd569420980"
+    },
+    {
+      "rank": 19,
+      "id": "6Tg8QGmtEvqx0z5OQO7i2H",
+      "name": "Cattiva",
+      "artists": [
+        "Luciano Caldore"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2739e35473d74a3324c706a8018"
+    },
+    {
+      "rank": 20,
       "id": "4inV3hMxNSRxY2gE5FIVMO",
       "name": "Puglia Crime (feat. RRARI DAL TACCO, Young Hash, Darié Baby, Lil Parta, Scaccia, 9x21, LB GANG)",
       "artists": [
@@ -177,24 +195,6 @@
         "LB GANG"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b2733ab30d473a0720d4ba1337e8"
-    },
-    {
-      "rank": 19,
-      "id": "6Tg8QGmtEvqx0z5OQO7i2H",
-      "name": "Cattiva",
-      "artists": [
-        "Luciano Caldore"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2739e35473d74a3324c706a8018"
-    },
-    {
-      "rank": 20,
-      "id": "4p8U0Nls3dmfb25GuXKuTB",
-      "name": "ME LO MERITO",
-      "artists": [
-        "Don Pero"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2739083b31ffc094cd569420980"
     }
   ],
   "top_artists": [
@@ -340,6 +340,96 @@
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-12T18:35:09.271Z",
+      "id": "4hZAxSYVhaiFousCQM8LFc",
+      "name": "Morto Mai (Piano Solo)",
+      "artists": [
+        "Lazza"
+      ]
+    },
+    {
+      "played_at": "2026-12-12T16:40:14.644Z",
+      "id": "3VjfNmIzBTYA4UFaUNpdY7",
+      "name": "DALE (feat. Frezza, G.Mineiro, R3versal)",
+      "artists": [
+        "Yung Snapp",
+        "Frezza",
+        "R3versal",
+        "G.Mineiro"
+      ]
+    },
+    {
+      "played_at": "2026-12-12T16:17:33.503Z",
+      "id": "65mFtMgnv4Utz3sCipiGh6",
+      "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
+      "artists": [
+        "Night Skinny",
+        "Artie 5ive",
+        "Guè",
+        "Jake La Furia"
+      ]
+    },
+    {
+      "played_at": "2026-12-12T16:14:02.892Z",
+      "id": "5eqZTkbRgfNphFukrFELXV",
+      "name": "P'FORZ",
+      "artists": [
+        "Geolier"
+      ]
+    },
+    {
+      "played_at": "2026-12-12T12:09:37.314Z",
+      "id": "7IyygFpQSALMtRffTAeUY0",
+      "name": "Intro",
+      "artists": [
+        "Dark Polo Gang"
+      ]
+    },
+    {
+      "played_at": "2026-12-12T12:08:03.467Z",
+      "id": "4wGJBNpa87qZK3zv4XAmd6",
+      "name": "POVERO CON GLI SBATTI (feat. Promessa, Tedua) / STANDING OVATION (feat. Paky)",
+      "artists": [
+        "Night Skinny",
+        "Promessa",
+        "Tedua",
+        "Paky"
+      ]
+    },
+    {
+      "played_at": "2026-12-12T11:54:15.898Z",
+      "id": "5u1uqhYrZQNe1YtKhacr2a",
+      "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
+      "artists": [
+        "Night Skinny",
+        "Jake La Furia",
+        "Promessa",
+        "Frah Quintale"
+      ]
+    },
+    {
+      "played_at": "2026-12-12T11:48:20.854Z",
+      "id": "65mFtMgnv4Utz3sCipiGh6",
+      "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
+      "artists": [
+        "Night Skinny",
+        "Artie 5ive",
+        "Guè",
+        "Jake La Furia"
+      ]
+    },
+    {
+      "played_at": "2026-12-12T07:33:34.541Z",
+      "id": "4S8vx507OlHxh2jnWR8amD",
+      "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
+      "artists": [
+        "Night Skinny",
+        "Alkhazar",
+        "Guè",
+        "Speranza"
+      ]
+    },
     {
       "played_at": "2026-12-11T21:46:20.822Z",
       "id": "70m2SuBHRCkxVpgqpXZPDk",
@@ -722,81 +812,6 @@
       "name": "CANZONE D'AMORE",
       "artists": [
         "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T15:03:00.553Z",
-      "id": "27hxptJe6ggW4HFu5eED73",
-      "name": "1H",
-      "artists": [
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T14:51:45.440Z",
-      "id": "1ZjXB8zCroH0K2D3HS3KYr",
-      "name": "Dal Dolore",
-      "artists": [
-        "DAYTONA KK"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T14:30:14.227Z",
-      "id": "3yW1q3R4FglYD4dUs2JbCA",
-      "name": "Cose Nostalgiche",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T14:26:32.693Z",
-      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
-      "name": "Victory Lap (feat. Shiva, Geolier)",
-      "artists": [
-        "Sfera Ebbasta",
-        "Shiva",
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T14:20:40.392Z",
-      "id": "3CK6Hf2IXtwKVbr7ZdnLjF",
-      "name": "Ti ricordi (feat. Ghali)",
-      "artists": [
-        "Sfera Ebbasta",
-        "Ghali"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T14:11:20.929Z",
-      "id": "1A19Rhn0eiTnzv5roFgXXU",
-      "name": "Account",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T14:08:15.826Z",
-      "id": "1WM7v9ZYHlo8jGT8iObOhw",
-      "name": "Non guardarmi così",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T14:04:56.537Z",
-      "id": "5enru95abMUdvoZGqaWqjL",
-      "name": "800 cv",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T14:00:04.347Z",
-      "id": "2PGcxFm284PpdW3xAbxt1h",
-      "name": "Purosangue",
-      "artists": [
-        "Sfera Ebbasta"
       ]
     }
   ]
