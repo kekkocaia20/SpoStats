@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "top_tracks": [
     {
       "rank": 1,
@@ -136,6 +136,34 @@
     },
     {
       "rank": 15,
+      "id": "7IyygFpQSALMtRffTAeUY0",
+      "name": "Intro",
+      "artists": [
+        "Dark Polo Gang"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2732ff1775d322ed6aa03136b05"
+    },
+    {
+      "rank": 16,
+      "id": "0ALE0y4tBQCkgRIw9GRUmd",
+      "name": "Ti soffro",
+      "artists": [
+        "Sfera Ebbasta"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
+      "rank": 17,
+      "id": "3QiRgLsRUWrErKPrWiD3NS",
+      "name": "Moonlight (feat. Tony Boy)",
+      "artists": [
+        "Sfera Ebbasta",
+        "Tony Boy"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
+      "rank": 18,
       "id": "4inV3hMxNSRxY2gE5FIVMO",
       "name": "Puglia Crime (feat. RRARI DAL TACCO, Young Hash, Darié Baby, Lil Parta, Scaccia, 9x21, LB GANG)",
       "artists": [
@@ -149,34 +177,6 @@
         "LB GANG"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b2733ab30d473a0720d4ba1337e8"
-    },
-    {
-      "rank": 16,
-      "id": "7IyygFpQSALMtRffTAeUY0",
-      "name": "Intro",
-      "artists": [
-        "Dark Polo Gang"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2732ff1775d322ed6aa03136b05"
-    },
-    {
-      "rank": 17,
-      "id": "0ALE0y4tBQCkgRIw9GRUmd",
-      "name": "Ti soffro",
-      "artists": [
-        "Sfera Ebbasta"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 18,
-      "id": "3QiRgLsRUWrErKPrWiD3NS",
-      "name": "Moonlight (feat. Tony Boy)",
-      "artists": [
-        "Sfera Ebbasta",
-        "Tony Boy"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
       "rank": 19,
@@ -207,10 +207,10 @@
     },
     {
       "rank": 2,
-      "id": "0EUR8jz8L936AEbV2Spkca",
-      "name": "Kid Yugi",
+      "id": "2E6AK3UPEGCvjnzuygCh2h",
+      "name": "Night Skinny",
       "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb900850c7826b981368ed66df"
+      "image": "https://i.scdn.co/image/ab6761610000e5eba6a802b96ae4b54be6d4a52c"
     },
     {
       "rank": 3,
@@ -221,125 +221,267 @@
     },
     {
       "rank": 4,
+      "id": "0EUR8jz8L936AEbV2Spkca",
+      "name": "Kid Yugi",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb900850c7826b981368ed66df"
+    },
+    {
+      "rank": 5,
       "id": "3IW7ScrzXmPvZhB27hmfgy",
       "name": "Jul",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebaa70253f73793a0ff061069e"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "2K5nCggbhSZ00YCYP5qkZS",
       "name": "Shiva",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebaef53e971834894d112256a6"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "59ZjXKy0c97P7681qe7Tsq",
       "name": "Issah",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb69d7f4097eaba5208166dd85"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "0jdNdfi4vAuVi7a6cPDFBM",
       "name": "Lazza",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eba6fa9c526ac155d3dc888c25"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "5eDdy8QxB47JsLASK2FI1m",
       "name": "Noano",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb43e2f3717c792fba5101f53f"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "6CKch2otN4SPznHf9ms5JF",
       "name": "Tony Effe",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebb28f356b0dafb29d5420aa20"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "5027tm2USoMfZicCl3mYFw",
       "name": "DAYTONA KK",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb6ada84c8c7f5334fbaa3d204"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "4CuMwzDzEdlUJMEna38VQ0",
       "name": "Dark Polo Gang",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb27ef01a02f53e0328aa034c6"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "0MSYpagcvnSP2o91Ji2OCw",
       "name": "KM",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebc2f54145f8b9c46ec4eeb7e0"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "246dkjvS1zLTtiykXe5h60",
       "name": "Post Malone",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebe17c0aa1714a03d62b5ce4e0"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "3LvwPiJQJ0da0GurKMToV0",
       "name": "Baby Gang",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb8edcd3fe24d4d37ed6c7c3c0"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "5Otk4eRecMMbC5YR4Iliou",
       "name": "Le-one",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebfe8aee930a855dd6bd82f0da"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": "73VKEgMtKpysM3ITNxkXDa",
       "name": "NAVAI",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebdedb837ec0c127e1b791d5fe"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "id": "0YPIovtLh5msFPFuCcn30R",
       "name": "CHO",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebfdb752f11d7c8ed3cf4dbc8a"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "id": "0hk4xVujcyOr6USD95wcWb",
       "name": "Sick Luke",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb8000c7d82f4d1653889d494c"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": "1KQJOTeIMbixtnSWY4sYs2",
       "name": "Paky",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebef0a78f1dc275a720f44cd06"
-    },
-    {
-      "rank": 20,
-      "id": "1NHdROm8HLgfbar8uCIZGk",
-      "name": "Skinny",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb9764054abd283d8431a59814"
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-11T21:46:20.822Z",
+      "id": "70m2SuBHRCkxVpgqpXZPDk",
+      "name": "Sentire La Musica",
+      "artists": [
+        "Kid Yugi"
+      ]
+    },
+    {
+      "played_at": "2026-12-11T19:42:31.329Z",
+      "id": "70m2SuBHRCkxVpgqpXZPDk",
+      "name": "Sentire La Musica",
+      "artists": [
+        "Kid Yugi"
+      ]
+    },
+    {
+      "played_at": "2026-12-11T12:22:34.864Z",
+      "id": "01Q6wAngQWqU4T1ppwuWVV",
+      "name": "'NA VITA ANNANZ (feat. MV Killa, Yung Snapp, Lele Blade, Vale Lambo, Geolier)",
+      "artists": [
+        "SLF",
+        "MV Killa",
+        "Yung Snapp",
+        "Lele Blade",
+        "Vale Lambo",
+        "Geolier"
+      ]
+    },
+    {
+      "played_at": "2026-12-11T12:22:11.663Z",
+      "id": "4wGJBNpa87qZK3zv4XAmd6",
+      "name": "POVERO CON GLI SBATTI (feat. Promessa, Tedua) / STANDING OVATION (feat. Paky)",
+      "artists": [
+        "Night Skinny",
+        "Promessa",
+        "Tedua",
+        "Paky"
+      ]
+    },
+    {
+      "played_at": "2026-12-11T12:18:52.356Z",
+      "id": "4S8vx507OlHxh2jnWR8amD",
+      "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
+      "artists": [
+        "Night Skinny",
+        "Alkhazar",
+        "Guè",
+        "Speranza"
+      ]
+    },
+    {
+      "played_at": "2026-12-11T12:12:30.474Z",
+      "id": "3MnDwNKQcKWkWqIu1qzJXE",
+      "name": "CI SARÒ (feat. 22simba, Tedua)",
+      "artists": [
+        "Night Skinny",
+        "22simba",
+        "Tedua"
+      ]
+    },
+    {
+      "played_at": "2026-12-11T12:08:26.080Z",
+      "id": "5u1uqhYrZQNe1YtKhacr2a",
+      "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
+      "artists": [
+        "Night Skinny",
+        "Jake La Furia",
+        "Promessa",
+        "Frah Quintale"
+      ]
+    },
+    {
+      "played_at": "2026-12-11T12:05:35.481Z",
+      "id": "65mFtMgnv4Utz3sCipiGh6",
+      "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
+      "artists": [
+        "Night Skinny",
+        "Artie 5ive",
+        "Guè",
+        "Jake La Furia"
+      ]
+    },
+    {
+      "played_at": "2026-12-11T10:38:22.933Z",
+      "id": "4xoRewbqiYpq33SWfYGBN2",
+      "name": "Romanée-Conti",
+      "artists": [
+        "SCH"
+      ]
+    },
+    {
+      "played_at": "2026-12-11T10:32:38.806Z",
+      "id": "61pERt3zm8QnDMacA8cv6v",
+      "name": "ABC",
+      "artists": [
+        "Alkhazar",
+        "Logos.Lux"
+      ]
+    },
+    {
+      "played_at": "2026-12-11T09:40:09.174Z",
+      "id": "4S8vx507OlHxh2jnWR8amD",
+      "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
+      "artists": [
+        "Night Skinny",
+        "Alkhazar",
+        "Guè",
+        "Speranza"
+      ]
+    },
+    {
+      "played_at": "2026-12-11T09:35:16.030Z",
+      "id": "4wGJBNpa87qZK3zv4XAmd6",
+      "name": "POVERO CON GLI SBATTI (feat. Promessa, Tedua) / STANDING OVATION (feat. Paky)",
+      "artists": [
+        "Night Skinny",
+        "Promessa",
+        "Tedua",
+        "Paky"
+      ]
+    },
+    {
+      "played_at": "2026-12-11T08:53:06.583Z",
+      "id": "00GbL4UEayvTmuRviSuQ2h",
+      "name": "RIONE (feat. Geolier)",
+      "artists": [
+        "Night Skinny",
+        "Geolier"
+      ]
+    },
+    {
+      "played_at": "2026-12-11T08:49:37.467Z",
+      "id": "65mFtMgnv4Utz3sCipiGh6",
+      "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
+      "artists": [
+        "Night Skinny",
+        "Artie 5ive",
+        "Guè",
+        "Jake La Furia"
+      ]
+    },
     {
       "played_at": "2026-12-11T00:24:24.391Z",
       "id": "65mFtMgnv4Utz3sCipiGh6",
@@ -655,126 +797,6 @@
       "name": "Purosangue",
       "artists": [
         "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T08:30:31.279Z",
-      "id": "7iyFHTSTHCgPG9vg9Ms9u5",
-      "name": "Monoï",
-      "artists": [
-        "Nima"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T08:29:55.126Z",
-      "id": "6yhGsx1ET7fUex2i0eskcM",
-      "name": "NO LOVE",
-      "artists": [
-        "RK",
-        "Gazo"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T08:25:22.755Z",
-      "id": "7nqJQMU9Q9fBI7CV2ynnPw",
-      "name": "Au bout de mes rêves",
-      "artists": [
-        "Jul"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T08:21:06.933Z",
-      "id": "60D27jhVYy14SZDFRcDJza",
-      "name": "Paixão",
-      "artists": [
-        "Jul"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T08:14:45.048Z",
-      "id": "183pr9DuHYgTwCI5OLCfk4",
-      "name": "BADDIES IN HOLLANDA",
-      "artists": [
-        "Issah",
-        "Frenna"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T08:12:31.188Z",
-      "id": "1ZjXB8zCroH0K2D3HS3KYr",
-      "name": "Dal Dolore",
-      "artists": [
-        "DAYTONA KK"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T08:05:22.122Z",
-      "id": "6HsjIddCDjQHW9GwIFLz22",
-      "name": "Acqua Santa",
-      "artists": [
-        "Shiva"
-      ]
-    },
-    {
-      "played_at": "2026-12-08T16:54:50.528Z",
-      "id": "1ZjXB8zCroH0K2D3HS3KYr",
-      "name": "Dal Dolore",
-      "artists": [
-        "DAYTONA KK"
-      ]
-    },
-    {
-      "played_at": "2026-12-08T16:49:55.938Z",
-      "id": "60D27jhVYy14SZDFRcDJza",
-      "name": "Paixão",
-      "artists": [
-        "Jul"
-      ]
-    },
-    {
-      "played_at": "2026-12-08T16:46:23.417Z",
-      "id": "712G0Lkp4byRpcvBCbpmeP",
-      "name": "D&G",
-      "artists": [
-        "DAYTONA KK",
-        "GOLDIE KK",
-        "Beak On The Night"
-      ]
-    },
-    {
-      "played_at": "2026-12-08T16:42:43.547Z",
-      "id": "6HsjIddCDjQHW9GwIFLz22",
-      "name": "Acqua Santa",
-      "artists": [
-        "Shiva"
-      ]
-    },
-    {
-      "played_at": "2026-12-08T16:01:20.475Z",
-      "id": "2ilhPSxiJ5JpoCf5oHHaae",
-      "name": "Hello",
-      "artists": [
-        "Ronnie Boy",
-        "VERI"
-      ]
-    },
-    {
-      "played_at": "2026-12-07T16:37:44.886Z",
-      "id": "1gtz4eIrhEqivOZuvyPUzG",
-      "name": "Space Jam",
-      "artists": [
-        "Jordan",
-        "LT",
-        "BLOODGANG BLDG"
-      ]
-    },
-    {
-      "played_at": "2026-12-07T16:36:51.768Z",
-      "id": "37N2vfNKVAfGWLIkQk3qii",
-      "name": "Oltre Un Buco",
-      "artists": [
-        "DAYTONA KK",
-        "Beak On The Night"
       ]
     }
   ]
