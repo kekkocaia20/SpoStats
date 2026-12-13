@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "top_tracks": [
     {
       "rank": 1,
@@ -173,28 +173,24 @@
     },
     {
       "rank": 19,
+      "id": "65mFtMgnv4Utz3sCipiGh6",
+      "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
+      "artists": [
+        "Night Skinny",
+        "Artie 5ive",
+        "Guè",
+        "Jake La Furia"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
+    },
+    {
+      "rank": 20,
       "id": "6Tg8QGmtEvqx0z5OQO7i2H",
       "name": "Cattiva",
       "artists": [
         "Luciano Caldore"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b2739e35473d74a3324c706a8018"
-    },
-    {
-      "rank": 20,
-      "id": "4inV3hMxNSRxY2gE5FIVMO",
-      "name": "Puglia Crime (feat. RRARI DAL TACCO, Young Hash, Darié Baby, Lil Parta, Scaccia, 9x21, LB GANG)",
-      "artists": [
-        "Kid Yugi",
-        "RRARI DAL TACCO",
-        "Young Hash",
-        "Darié Baby",
-        "Lil Parta",
-        "Scaccia",
-        "9x21",
-        "LB GANG"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2733ab30d473a0720d4ba1337e8"
     }
   ],
   "top_artists": [
@@ -340,6 +336,50 @@
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-12T23:39:12.243Z",
+      "id": "2kg6Iin5TUKLfNWFVpoagK",
+      "name": "BENNY BLANCO (feat. Achille Lauro, Tony Boy, Simba La Rue)",
+      "artists": [
+        "Night Skinny",
+        "Achille Lauro",
+        "Tony Boy",
+        "Simba La Rue",
+        "FT Kings"
+      ]
+    },
+    {
+      "played_at": "2026-12-12T23:37:15.592Z",
+      "id": "3MnDwNKQcKWkWqIu1qzJXE",
+      "name": "CI SARÒ (feat. 22simba, Tedua)",
+      "artists": [
+        "Night Skinny",
+        "22simba",
+        "Tedua"
+      ]
+    },
+    {
+      "played_at": "2026-12-12T23:33:11.181Z",
+      "id": "5u1uqhYrZQNe1YtKhacr2a",
+      "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
+      "artists": [
+        "Night Skinny",
+        "Jake La Furia",
+        "Promessa",
+        "Frah Quintale"
+      ]
+    },
+    {
+      "played_at": "2026-12-12T23:30:20.566Z",
+      "id": "65mFtMgnv4Utz3sCipiGh6",
+      "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
+      "artists": [
+        "Night Skinny",
+        "Artie 5ive",
+        "Guè",
+        "Jake La Furia"
+      ]
+    },
     {
       "played_at": "2026-12-12T18:35:09.271Z",
       "id": "4hZAxSYVhaiFousCQM8LFc",
@@ -775,43 +815,6 @@
         "DDM",
         "Whizy",
         "Yung Snapp"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T15:24:02.740Z",
-      "id": "1ljOXO8cgSa8qntDVlP9uu",
-      "name": "Bullet Ballet (feat. Artie 5ive)",
-      "artists": [
-        "Kid Yugi",
-        "Artie 5ive"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T15:20:30.670Z",
-      "id": "6Q6ixu5s495qc6SeY6R5gN",
-      "name": "2 GIORNI DI FILA (feat. Sfera Ebbasta, ANNA)",
-      "artists": [
-        "Geolier",
-        "Sfera Ebbasta",
-        "ANNA"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T15:16:09.507Z",
-      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
-      "name": "Victory Lap (feat. Shiva, Geolier)",
-      "artists": [
-        "Sfera Ebbasta",
-        "Shiva",
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T15:06:22.887Z",
-      "id": "4y6dL9H2C3XKnGSVzeEq5D",
-      "name": "CANZONE D'AMORE",
-      "artists": [
-        "Geolier"
       ]
     }
   ]
