@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "top_tracks": [
     {
       "rank": 1,
@@ -164,15 +164,6 @@
     },
     {
       "rank": 18,
-      "id": "4p8U0Nls3dmfb25GuXKuTB",
-      "name": "ME LO MERITO",
-      "artists": [
-        "Don Pero"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2739083b31ffc094cd569420980"
-    },
-    {
-      "rank": 19,
       "id": "65mFtMgnv4Utz3sCipiGh6",
       "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
       "artists": [
@@ -184,13 +175,25 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     },
     {
-      "rank": 20,
-      "id": "6Tg8QGmtEvqx0z5OQO7i2H",
-      "name": "Cattiva",
+      "rank": 19,
+      "id": "4p8U0Nls3dmfb25GuXKuTB",
+      "name": "ME LO MERITO",
       "artists": [
-        "Luciano Caldore"
+        "Don Pero"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2739e35473d74a3324c706a8018"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2739083b31ffc094cd569420980"
+    },
+    {
+      "rank": 20,
+      "id": "4S8vx507OlHxh2jnWR8amD",
+      "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
+      "artists": [
+        "Night Skinny",
+        "Alkhazar",
+        "Guè",
+        "Speranza"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     }
   ],
   "top_artists": [
@@ -287,55 +290,162 @@
     },
     {
       "rank": 14,
-      "id": "246dkjvS1zLTtiykXe5h60",
-      "name": "Post Malone",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebe17c0aa1714a03d62b5ce4e0"
-    },
-    {
-      "rank": 15,
       "id": "3LvwPiJQJ0da0GurKMToV0",
       "name": "Baby Gang",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb8edcd3fe24d4d37ed6c7c3c0"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "5Otk4eRecMMbC5YR4Iliou",
       "name": "Le-one",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebfe8aee930a855dd6bd82f0da"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "id": "73VKEgMtKpysM3ITNxkXDa",
       "name": "NAVAI",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebdedb837ec0c127e1b791d5fe"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "0YPIovtLh5msFPFuCcn30R",
       "name": "CHO",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebfdb752f11d7c8ed3cf4dbc8a"
     },
     {
-      "rank": 19,
+      "rank": 18,
       "id": "0hk4xVujcyOr6USD95wcWb",
       "name": "Sick Luke",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb8000c7d82f4d1653889d494c"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "1KQJOTeIMbixtnSWY4sYs2",
       "name": "Paky",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebef0a78f1dc275a720f44cd06"
+    },
+    {
+      "rank": 20,
+      "id": "1NHdROm8HLgfbar8uCIZGk",
+      "name": "Skinny",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb9764054abd283d8431a59814"
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-13T11:40:06.771Z",
+      "id": "4S8vx507OlHxh2jnWR8amD",
+      "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
+      "artists": [
+        "Night Skinny",
+        "Alkhazar",
+        "Guè",
+        "Speranza"
+      ]
+    },
+    {
+      "played_at": "2026-12-13T11:38:25.732Z",
+      "id": "3MnDwNKQcKWkWqIu1qzJXE",
+      "name": "CI SARÒ (feat. 22simba, Tedua)",
+      "artists": [
+        "Night Skinny",
+        "22simba",
+        "Tedua"
+      ]
+    },
+    {
+      "played_at": "2026-12-13T11:33:45.899Z",
+      "id": "5u1uqhYrZQNe1YtKhacr2a",
+      "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
+      "artists": [
+        "Night Skinny",
+        "Jake La Furia",
+        "Promessa",
+        "Frah Quintale"
+      ]
+    },
+    {
+      "played_at": "2026-12-13T11:20:35.185Z",
+      "id": "4ULXYMW5DDcNxcRdTVfqVc",
+      "name": "CARRARA (feat. Simba La Rue)",
+      "artists": [
+        "Tony Effe",
+        "Simba La Rue"
+      ]
+    },
+    {
+      "played_at": "2026-12-13T11:15:34.640Z",
+      "id": "4wGJBNpa87qZK3zv4XAmd6",
+      "name": "POVERO CON GLI SBATTI (feat. Promessa, Tedua) / STANDING OVATION (feat. Paky)",
+      "artists": [
+        "Night Skinny",
+        "Promessa",
+        "Tedua",
+        "Paky"
+      ]
+    },
+    {
+      "played_at": "2026-12-13T11:12:23.445Z",
+      "id": "4S8vx507OlHxh2jnWR8amD",
+      "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
+      "artists": [
+        "Night Skinny",
+        "Alkhazar",
+        "Guè",
+        "Speranza"
+      ]
+    },
+    {
+      "played_at": "2026-12-13T11:08:45.845Z",
+      "id": "2kg6Iin5TUKLfNWFVpoagK",
+      "name": "BENNY BLANCO (feat. Achille Lauro, Tony Boy, Simba La Rue)",
+      "artists": [
+        "Night Skinny",
+        "Achille Lauro",
+        "Tony Boy",
+        "Simba La Rue",
+        "FT Kings"
+      ]
+    },
+    {
+      "played_at": "2026-12-13T11:04:15.607Z",
+      "id": "3MnDwNKQcKWkWqIu1qzJXE",
+      "name": "CI SARÒ (feat. 22simba, Tedua)",
+      "artists": [
+        "Night Skinny",
+        "22simba",
+        "Tedua"
+      ]
+    },
+    {
+      "played_at": "2026-12-13T10:57:02.271Z",
+      "id": "5u1uqhYrZQNe1YtKhacr2a",
+      "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
+      "artists": [
+        "Night Skinny",
+        "Jake La Furia",
+        "Promessa",
+        "Frah Quintale"
+      ]
+    },
+    {
+      "played_at": "2026-12-13T10:53:17.248Z",
+      "id": "65mFtMgnv4Utz3sCipiGh6",
+      "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
+      "artists": [
+        "Night Skinny",
+        "Artie 5ive",
+        "Guè",
+        "Jake La Furia"
+      ]
+    },
     {
       "played_at": "2026-12-12T23:39:12.243Z",
       "id": "2kg6Iin5TUKLfNWFVpoagK",
@@ -724,97 +834,6 @@
       "name": "Dal Dolore",
       "artists": [
         "DAYTONA KK"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T16:10:49.889Z",
-      "id": "5r9wBfbbK4JcZUEAGFg6su",
-      "name": "Sola (feat. Lazza, Tedua)",
-      "artists": [
-        "Baby Gang",
-        "Higashi",
-        "Lazza",
-        "Tedua"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T16:09:31.949Z",
-      "id": "1k98jczpVBUfMYrl17atud",
-      "name": "MEZZE VERITÀ (feat. Kid Yugi)",
-      "artists": [
-        "Lazza",
-        "Kid Yugi"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T16:06:08.319Z",
-      "id": "0SsUOrXUM2gZxVLYizZfQZ",
-      "name": "PANICO (feat. Takagi & Ketra)",
-      "artists": [
-        "Lazza",
-        "Takagi & Ketra"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T16:02:59.248Z",
-      "id": "5IbrGxWxB427KJEDrphgRN",
-      "name": "Vorrei (feat. Lazza)",
-      "artists": [
-        "Shiva",
-        "Lazza"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T15:59:47.506Z",
-      "id": "01DXwNf1GzEJkYTbXgL0eb",
-      "name": "USCITO DI GALERA",
-      "artists": [
-        "Lazza"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T15:46:02.993Z",
-      "id": "4midGjEpVz0mYkIdQMFX3l",
-      "name": "CHIAGNE (feat. Lazza & Takagi & Ketra)",
-      "artists": [
-        "Geolier",
-        "Lazza",
-        "Takagi & Ketra"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T15:42:49.853Z",
-      "id": "0mHC3BK9vFGoEU0EcGPWRZ",
-      "name": "CENERE",
-      "artists": [
-        "Lazza"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T15:38:51.553Z",
-      "id": "6SQmh0L5icrThwGDTeLkg1",
-      "name": "MOLOTOV",
-      "artists": [
-        "Lazza"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T15:31:49.659Z",
-      "id": "3GNdB5bw9Nal39eCqCLJAm",
-      "name": "Tech Pack (feat. Kid Yugi)",
-      "artists": [
-        "Don Pero",
-        "Kid Yugi"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T15:29:20.761Z",
-      "id": "1xXnRKGpMeUowZJxQxzKCl",
-      "name": "Sott o Maradona",
-      "artists": [
-        "DDM",
-        "Whizy",
-        "Yung Snapp"
       ]
     }
   ]
