@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "top_tracks": [
     {
       "rank": 1,
@@ -21,16 +21,6 @@
     },
     {
       "rank": 3,
-      "id": "5YHHKmrMGrgPK1rnHS9Oag",
-      "name": "BADBAD",
-      "artists": [
-        "Noano",
-        "KM"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273070593ccbe5c81e1e16aa73f"
-    },
-    {
-      "rank": 4,
       "id": "3yW1q3R4FglYD4dUs2JbCA",
       "name": "Cose Nostalgiche",
       "artists": [
@@ -39,7 +29,7 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
       "name": "Victory Lap (feat. Shiva, Geolier)",
       "artists": [
@@ -48,6 +38,16 @@
         "Geolier"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
+      "rank": 5,
+      "id": "5YHHKmrMGrgPK1rnHS9Oag",
+      "name": "BADBAD",
+      "artists": [
+        "Noano",
+        "KM"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273070593ccbe5c81e1e16aa73f"
     },
     {
       "rank": 6,
@@ -70,16 +70,6 @@
     },
     {
       "rank": 8,
-      "id": "0cnt8TurPDB0URgPEFPT39",
-      "name": "EMANUELE E ANDREA (feat. Shiva)",
-      "artists": [
-        "Geolier",
-        "Shiva"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f3a372869f049effdc61ccbf"
-    },
-    {
-      "rank": 9,
       "id": "3CK6Hf2IXtwKVbr7ZdnLjF",
       "name": "Ti ricordi (feat. Ghali)",
       "artists": [
@@ -87,6 +77,16 @@
         "Ghali"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
+      "rank": 9,
+      "id": "0cnt8TurPDB0URgPEFPT39",
+      "name": "EMANUELE E ANDREA (feat. Shiva)",
+      "artists": [
+        "Geolier",
+        "Shiva"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f3a372869f049effdc61ccbf"
     },
     {
       "rank": 10,
@@ -136,12 +136,15 @@
     },
     {
       "rank": 15,
-      "id": "7IyygFpQSALMtRffTAeUY0",
-      "name": "Intro",
+      "id": "65mFtMgnv4Utz3sCipiGh6",
+      "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
       "artists": [
-        "Dark Polo Gang"
+        "Night Skinny",
+        "Artie 5ive",
+        "Guè",
+        "Jake La Furia"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2732ff1775d322ed6aa03136b05"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     },
     {
       "rank": 16,
@@ -164,18 +167,6 @@
     },
     {
       "rank": 18,
-      "id": "65mFtMgnv4Utz3sCipiGh6",
-      "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
-      "artists": [
-        "Night Skinny",
-        "Artie 5ive",
-        "Guè",
-        "Jake La Furia"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
-    },
-    {
-      "rank": 19,
       "id": "4p8U0Nls3dmfb25GuXKuTB",
       "name": "ME LO MERITO",
       "artists": [
@@ -184,7 +175,7 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2739083b31ffc094cd569420980"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "4S8vx507OlHxh2jnWR8amD",
       "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
       "artists": [
@@ -194,6 +185,15 @@
         "Speranza"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
+    },
+    {
+      "rank": 20,
+      "id": "7IyygFpQSALMtRffTAeUY0",
+      "name": "Intro",
+      "artists": [
+        "Dark Polo Gang"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2732ff1775d322ed6aa03136b05"
     }
   ],
   "top_artists": [
@@ -220,45 +220,45 @@
     },
     {
       "rank": 4,
-      "id": "0EUR8jz8L936AEbV2Spkca",
-      "name": "Kid Yugi",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb900850c7826b981368ed66df"
-    },
-    {
-      "rank": 5,
       "id": "3IW7ScrzXmPvZhB27hmfgy",
       "name": "Jul",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebaa70253f73793a0ff061069e"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "2K5nCggbhSZ00YCYP5qkZS",
       "name": "Shiva",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebaef53e971834894d112256a6"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "59ZjXKy0c97P7681qe7Tsq",
       "name": "Issah",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb69d7f4097eaba5208166dd85"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "0jdNdfi4vAuVi7a6cPDFBM",
       "name": "Lazza",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eba6fa9c526ac155d3dc888c25"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "5eDdy8QxB47JsLASK2FI1m",
       "name": "Noano",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb43e2f3717c792fba5101f53f"
+    },
+    {
+      "rank": 9,
+      "id": "0EUR8jz8L936AEbV2Spkca",
+      "name": "Kid Yugi",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb900850c7826b981368ed66df"
     },
     {
       "rank": 10,
@@ -290,55 +290,162 @@
     },
     {
       "rank": 14,
-      "id": "3LvwPiJQJ0da0GurKMToV0",
-      "name": "Baby Gang",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb8edcd3fe24d4d37ed6c7c3c0"
-    },
-    {
-      "rank": 15,
-      "id": "5Otk4eRecMMbC5YR4Iliou",
-      "name": "Le-one",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebfe8aee930a855dd6bd82f0da"
-    },
-    {
-      "rank": 16,
-      "id": "73VKEgMtKpysM3ITNxkXDa",
-      "name": "NAVAI",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebdedb837ec0c127e1b791d5fe"
-    },
-    {
-      "rank": 17,
       "id": "0YPIovtLh5msFPFuCcn30R",
       "name": "CHO",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebfdb752f11d7c8ed3cf4dbc8a"
     },
     {
-      "rank": 18,
+      "rank": 15,
       "id": "0hk4xVujcyOr6USD95wcWb",
       "name": "Sick Luke",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb8000c7d82f4d1653889d494c"
     },
     {
-      "rank": 19,
+      "rank": 16,
       "id": "1KQJOTeIMbixtnSWY4sYs2",
       "name": "Paky",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebef0a78f1dc275a720f44cd06"
     },
     {
-      "rank": 20,
-      "id": "1NHdROm8HLgfbar8uCIZGk",
-      "name": "Skinny",
+      "rank": 17,
+      "id": "3LvwPiJQJ0da0GurKMToV0",
+      "name": "Baby Gang",
       "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb9764054abd283d8431a59814"
+      "image": "https://i.scdn.co/image/ab6761610000e5eb8edcd3fe24d4d37ed6c7c3c0"
+    },
+    {
+      "rank": 18,
+      "id": "6PsQc21YZU7WNfiODG69Qk",
+      "name": "Tony Boy",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb547e327d5a093a1a8cc4c6a0"
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-15T00:36:28.517Z",
+      "id": "3Fk8tSaCSiJ5AxffMi3UTs",
+      "name": "Tony Montana (feat. Gucci Mane)",
+      "artists": [
+        "Tony Effe",
+        "Gucci Mane"
+      ]
+    },
+    {
+      "played_at": "2026-12-15T00:36:02.144Z",
+      "id": "4ULXYMW5DDcNxcRdTVfqVc",
+      "name": "CARRARA (feat. Simba La Rue)",
+      "artists": [
+        "Tony Effe",
+        "Simba La Rue"
+      ]
+    },
+    {
+      "played_at": "2026-12-14T17:05:22.867Z",
+      "id": "5eqZTkbRgfNphFukrFELXV",
+      "name": "P'FORZ",
+      "artists": [
+        "Geolier"
+      ]
+    },
+    {
+      "played_at": "2026-12-14T16:56:03.843Z",
+      "id": "4S8vx507OlHxh2jnWR8amD",
+      "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
+      "artists": [
+        "Night Skinny",
+        "Alkhazar",
+        "Guè",
+        "Speranza"
+      ]
+    },
+    {
+      "played_at": "2026-12-14T16:49:37.894Z",
+      "id": "3MnDwNKQcKWkWqIu1qzJXE",
+      "name": "CI SARÒ (feat. 22simba, Tedua)",
+      "artists": [
+        "Night Skinny",
+        "22simba",
+        "Tedua"
+      ]
+    },
+    {
+      "played_at": "2026-12-14T16:45:33.463Z",
+      "id": "5u1uqhYrZQNe1YtKhacr2a",
+      "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
+      "artists": [
+        "Night Skinny",
+        "Jake La Furia",
+        "Promessa",
+        "Frah Quintale"
+      ]
+    },
+    {
+      "played_at": "2026-12-14T16:42:42.832Z",
+      "id": "65mFtMgnv4Utz3sCipiGh6",
+      "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
+      "artists": [
+        "Night Skinny",
+        "Artie 5ive",
+        "Guè",
+        "Jake La Furia"
+      ]
+    },
+    {
+      "played_at": "2026-12-14T07:13:40.630Z",
+      "id": "00GbL4UEayvTmuRviSuQ2h",
+      "name": "RIONE (feat. Geolier)",
+      "artists": [
+        "Night Skinny",
+        "Geolier"
+      ]
+    },
+    {
+      "played_at": "2026-12-14T07:13:08.094Z",
+      "id": "4wGJBNpa87qZK3zv4XAmd6",
+      "name": "POVERO CON GLI SBATTI (feat. Promessa, Tedua) / STANDING OVATION (feat. Paky)",
+      "artists": [
+        "Night Skinny",
+        "Promessa",
+        "Tedua",
+        "Paky"
+      ]
+    },
+    {
+      "played_at": "2026-12-14T07:09:56.853Z",
+      "id": "4S8vx507OlHxh2jnWR8amD",
+      "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
+      "artists": [
+        "Night Skinny",
+        "Alkhazar",
+        "Guè",
+        "Speranza"
+      ]
+    },
+    {
+      "played_at": "2026-12-14T07:02:37.553Z",
+      "id": "3MnDwNKQcKWkWqIu1qzJXE",
+      "name": "CI SARÒ (feat. 22simba, Tedua)",
+      "artists": [
+        "Night Skinny",
+        "22simba",
+        "Tedua"
+      ]
+    },
+    {
+      "played_at": "2026-12-14T06:58:28.901Z",
+      "id": "5u1uqhYrZQNe1YtKhacr2a",
+      "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
+      "artists": [
+        "Night Skinny",
+        "Jake La Furia",
+        "Promessa",
+        "Frah Quintale"
+      ]
+    },
     {
       "played_at": "2026-12-13T11:40:06.771Z",
       "id": "4S8vx507OlHxh2jnWR8amD",
@@ -731,109 +838,6 @@
         "Artie 5ive",
         "Guè",
         "Jake La Furia"
-      ]
-    },
-    {
-      "played_at": "2026-12-10T16:51:05.064Z",
-      "id": "5eRy8OYaPS3XB5DCzDolks",
-      "name": "Così Non Va Bene (feat. Nerissima Serpe)",
-      "artists": [
-        "Faneto",
-        "Nerissima Serpe"
-      ]
-    },
-    {
-      "played_at": "2026-12-10T16:50:48.580Z",
-      "id": "1WM7v9ZYHlo8jGT8iObOhw",
-      "name": "Non guardarmi così",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-10T16:39:34.287Z",
-      "id": "2PGcxFm284PpdW3xAbxt1h",
-      "name": "Purosangue",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-10T16:26:00.807Z",
-      "id": "1ZjXB8zCroH0K2D3HS3KYr",
-      "name": "Dal Dolore",
-      "artists": [
-        "DAYTONA KK"
-      ]
-    },
-    {
-      "played_at": "2026-12-10T12:14:05.869Z",
-      "id": "4ULXYMW5DDcNxcRdTVfqVc",
-      "name": "CARRARA (feat. Simba La Rue)",
-      "artists": [
-        "Tony Effe",
-        "Simba La Rue"
-      ]
-    },
-    {
-      "played_at": "2026-12-10T07:51:52.326Z",
-      "id": "2zF0YIYxqN0sABf2Ovj5B2",
-      "name": "Pretty Woman",
-      "artists": [
-        "Luciano",
-        "Shiva"
-      ]
-    },
-    {
-      "played_at": "2026-12-10T07:51:11.623Z",
-      "id": "0cnt8TurPDB0URgPEFPT39",
-      "name": "EMANUELE E ANDREA (feat. Shiva)",
-      "artists": [
-        "Geolier",
-        "Shiva"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T21:04:37.896Z",
-      "id": "1A19Rhn0eiTnzv5roFgXXU",
-      "name": "Account",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T19:25:37.539Z",
-      "id": "2KTCp9xS1kPRUBBRrv3kV7",
-      "name": "Quante volte",
-      "artists": [
-        "Sovain"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T19:25:20.730Z",
-      "id": "3VjfNmIzBTYA4UFaUNpdY7",
-      "name": "DALE (feat. Frezza, G.Mineiro, R3versal)",
-      "artists": [
-        "Yung Snapp",
-        "Frezza",
-        "R3versal",
-        "G.Mineiro"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T19:07:09.726Z",
-      "id": "1A19Rhn0eiTnzv5roFgXXU",
-      "name": "Account",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-09T19:04:17.144Z",
-      "id": "1ZjXB8zCroH0K2D3HS3KYr",
-      "name": "Dal Dolore",
-      "artists": [
-        "DAYTONA KK"
       ]
     }
   ]
