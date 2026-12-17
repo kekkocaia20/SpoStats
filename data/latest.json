@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "top_tracks": [
     {
       "rank": 1,
@@ -321,6 +321,27 @@
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-17T00:01:30.032Z",
+      "id": "3MnDwNKQcKWkWqIu1qzJXE",
+      "name": "CI SARÒ (feat. 22simba, Tedua)",
+      "artists": [
+        "Night Skinny",
+        "22simba",
+        "Tedua"
+      ]
+    },
+    {
+      "played_at": "2026-12-17T00:00:42.884Z",
+      "id": "5u1uqhYrZQNe1YtKhacr2a",
+      "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
+      "artists": [
+        "Night Skinny",
+        "Jake La Furia",
+        "Promessa",
+        "Frah Quintale"
+      ]
+    },
     {
       "played_at": "2026-12-16T17:08:47.242Z",
       "id": "4S8vx507OlHxh2jnWR8amD",
@@ -805,29 +826,6 @@
         "Jake La Furia",
         "Promessa",
         "Frah Quintale"
-      ]
-    },
-    {
-      "played_at": "2026-12-13T10:53:17.248Z",
-      "id": "65mFtMgnv4Utz3sCipiGh6",
-      "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
-      "artists": [
-        "Night Skinny",
-        "Artie 5ive",
-        "Guè",
-        "Jake La Furia"
-      ]
-    },
-    {
-      "played_at": "2026-12-12T23:39:12.243Z",
-      "id": "2kg6Iin5TUKLfNWFVpoagK",
-      "name": "BENNY BLANCO (feat. Achille Lauro, Tony Boy, Simba La Rue)",
-      "artists": [
-        "Night Skinny",
-        "Achille Lauro",
-        "Tony Boy",
-        "Simba La Rue",
-        "FT Kings"
       ]
     }
   ]
