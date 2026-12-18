@@ -41,16 +41,6 @@
     },
     {
       "rank": 5,
-      "id": "183pr9DuHYgTwCI5OLCfk4",
-      "name": "BADDIES IN HOLLANDA",
-      "artists": [
-        "Issah",
-        "Frenna"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b27332324413978b5569d0d3d999"
-    },
-    {
-      "rank": 6,
       "id": "65mFtMgnv4Utz3sCipiGh6",
       "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
       "artists": [
@@ -62,7 +52,26 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     },
     {
+      "rank": 6,
+      "id": "183pr9DuHYgTwCI5OLCfk4",
+      "name": "BADDIES IN HOLLANDA",
+      "artists": [
+        "Issah",
+        "Frenna"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b27332324413978b5569d0d3d999"
+    },
+    {
       "rank": 7,
+      "id": "60D27jhVYy14SZDFRcDJza",
+      "name": "Paixão",
+      "artists": [
+        "Jul"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6"
+    },
+    {
+      "rank": 8,
       "id": "5YHHKmrMGrgPK1rnHS9Oag",
       "name": "BADBAD",
       "artists": [
@@ -70,15 +79,6 @@
         "KM"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273070593ccbe5c81e1e16aa73f"
-    },
-    {
-      "rank": 8,
-      "id": "60D27jhVYy14SZDFRcDJza",
-      "name": "Paixão",
-      "artists": [
-        "Jul"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6"
     },
     {
       "rank": 9,
@@ -130,24 +130,6 @@
     },
     {
       "rank": 14,
-      "id": "6HsjIddCDjQHW9GwIFLz22",
-      "name": "Acqua Santa",
-      "artists": [
-        "Shiva"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273bf0ba366b35b3a29f74c8c18"
-    },
-    {
-      "rank": 15,
-      "id": "1ZjXB8zCroH0K2D3HS3KYr",
-      "name": "Dal Dolore",
-      "artists": [
-        "DAYTONA KK"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b27307bcf71fd7d0e7139ef9a267"
-    },
-    {
-      "rank": 16,
       "id": "4S8vx507OlHxh2jnWR8amD",
       "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
       "artists": [
@@ -157,6 +139,24 @@
         "Speranza"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
+    },
+    {
+      "rank": 15,
+      "id": "6HsjIddCDjQHW9GwIFLz22",
+      "name": "Acqua Santa",
+      "artists": [
+        "Shiva"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273bf0ba366b35b3a29f74c8c18"
+    },
+    {
+      "rank": 16,
+      "id": "1ZjXB8zCroH0K2D3HS3KYr",
+      "name": "Dal Dolore",
+      "artists": [
+        "DAYTONA KK"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b27307bcf71fd7d0e7139ef9a267"
     },
     {
       "rank": 17,
@@ -172,15 +172,6 @@
     },
     {
       "rank": 18,
-      "id": "0ALE0y4tBQCkgRIw9GRUmd",
-      "name": "Ti soffro",
-      "artists": [
-        "Sfera Ebbasta"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 19,
       "id": "3MnDwNKQcKWkWqIu1qzJXE",
       "name": "CI SARÒ (feat. 22simba, Tedua)",
       "artists": [
@@ -189,6 +180,15 @@
         "Tedua"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
+    },
+    {
+      "rank": 19,
+      "id": "0ALE0y4tBQCkgRIw9GRUmd",
+      "name": "Ti soffro",
+      "artists": [
+        "Sfera Ebbasta"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
       "rank": 20,
@@ -288,6 +288,78 @@
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-18T14:08:43.816Z",
+      "id": "3mi8Wq9c5515s6AFQmuWBZ",
+      "name": "Marseillais",
+      "artists": [
+        "Jul"
+      ]
+    },
+    {
+      "played_at": "2026-12-18T13:58:23.832Z",
+      "id": "1k98jczpVBUfMYrl17atud",
+      "name": "MEZZE VERITÀ (feat. Kid Yugi)",
+      "artists": [
+        "Lazza",
+        "Kid Yugi"
+      ]
+    },
+    {
+      "played_at": "2026-12-18T13:51:37.379Z",
+      "id": "4S8vx507OlHxh2jnWR8amD",
+      "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
+      "artists": [
+        "Night Skinny",
+        "Alkhazar",
+        "Guè",
+        "Speranza"
+      ]
+    },
+    {
+      "played_at": "2026-12-18T13:47:59.814Z",
+      "id": "2kg6Iin5TUKLfNWFVpoagK",
+      "name": "BENNY BLANCO (feat. Achille Lauro, Tony Boy, Simba La Rue)",
+      "artists": [
+        "Night Skinny",
+        "Achille Lauro",
+        "Tony Boy",
+        "Simba La Rue",
+        "FT Kings"
+      ]
+    },
+    {
+      "played_at": "2026-12-18T13:44:40.676Z",
+      "id": "3MnDwNKQcKWkWqIu1qzJXE",
+      "name": "CI SARÒ (feat. 22simba, Tedua)",
+      "artists": [
+        "Night Skinny",
+        "22simba",
+        "Tedua"
+      ]
+    },
+    {
+      "played_at": "2026-12-18T13:40:36.242Z",
+      "id": "5u1uqhYrZQNe1YtKhacr2a",
+      "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
+      "artists": [
+        "Night Skinny",
+        "Jake La Furia",
+        "Promessa",
+        "Frah Quintale"
+      ]
+    },
+    {
+      "played_at": "2026-12-18T13:37:45.604Z",
+      "id": "65mFtMgnv4Utz3sCipiGh6",
+      "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
+      "artists": [
+        "Night Skinny",
+        "Artie 5ive",
+        "Guè",
+        "Jake La Furia"
+      ]
+    },
     {
       "played_at": "2026-12-17T23:36:16.084Z",
       "id": "3cO1eQbsIOXT6w9x0vXLNZ",
@@ -719,77 +791,6 @@
       "artists": [
         "Tony Effe",
         "Simba La Rue"
-      ]
-    },
-    {
-      "played_at": "2026-12-14T17:05:22.867Z",
-      "id": "5eqZTkbRgfNphFukrFELXV",
-      "name": "P'FORZ",
-      "artists": [
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-14T16:56:03.843Z",
-      "id": "4S8vx507OlHxh2jnWR8amD",
-      "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
-      "artists": [
-        "Night Skinny",
-        "Alkhazar",
-        "Guè",
-        "Speranza"
-      ]
-    },
-    {
-      "played_at": "2026-12-14T16:49:37.894Z",
-      "id": "3MnDwNKQcKWkWqIu1qzJXE",
-      "name": "CI SARÒ (feat. 22simba, Tedua)",
-      "artists": [
-        "Night Skinny",
-        "22simba",
-        "Tedua"
-      ]
-    },
-    {
-      "played_at": "2026-12-14T16:45:33.463Z",
-      "id": "5u1uqhYrZQNe1YtKhacr2a",
-      "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
-      "artists": [
-        "Night Skinny",
-        "Jake La Furia",
-        "Promessa",
-        "Frah Quintale"
-      ]
-    },
-    {
-      "played_at": "2026-12-14T16:42:42.832Z",
-      "id": "65mFtMgnv4Utz3sCipiGh6",
-      "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
-      "artists": [
-        "Night Skinny",
-        "Artie 5ive",
-        "Guè",
-        "Jake La Furia"
-      ]
-    },
-    {
-      "played_at": "2026-12-14T07:13:40.630Z",
-      "id": "00GbL4UEayvTmuRviSuQ2h",
-      "name": "RIONE (feat. Geolier)",
-      "artists": [
-        "Night Skinny",
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-14T07:13:08.094Z",
-      "id": "4wGJBNpa87qZK3zv4XAmd6",
-      "name": "POVERO CON GLI SBATTI (feat. Promessa, Tedua) / STANDING OVATION (feat. Paky)",
-      "artists": [
-        "Night Skinny",
-        "Promessa",
-        "Tedua",
-        "Paky"
       ]
     }
   ]
