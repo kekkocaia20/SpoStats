@@ -112,24 +112,6 @@
     },
     {
       "rank": 12,
-      "id": "5enru95abMUdvoZGqaWqjL",
-      "name": "800 cv",
-      "artists": [
-        "Sfera Ebbasta"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 13,
-      "id": "1WM7v9ZYHlo8jGT8iObOhw",
-      "name": "Non guardarmi così",
-      "artists": [
-        "Sfera Ebbasta"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 14,
       "id": "4S8vx507OlHxh2jnWR8amD",
       "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
       "artists": [
@@ -141,25 +123,25 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     },
     {
+      "rank": 13,
+      "id": "5enru95abMUdvoZGqaWqjL",
+      "name": "800 cv",
+      "artists": [
+        "Sfera Ebbasta"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
+      "rank": 14,
+      "id": "1WM7v9ZYHlo8jGT8iObOhw",
+      "name": "Non guardarmi così",
+      "artists": [
+        "Sfera Ebbasta"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
       "rank": 15,
-      "id": "6HsjIddCDjQHW9GwIFLz22",
-      "name": "Acqua Santa",
-      "artists": [
-        "Shiva"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273bf0ba366b35b3a29f74c8c18"
-    },
-    {
-      "rank": 16,
-      "id": "1ZjXB8zCroH0K2D3HS3KYr",
-      "name": "Dal Dolore",
-      "artists": [
-        "DAYTONA KK"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b27307bcf71fd7d0e7139ef9a267"
-    },
-    {
-      "rank": 17,
       "id": "5u1uqhYrZQNe1YtKhacr2a",
       "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
       "artists": [
@@ -169,6 +151,24 @@
         "Frah Quintale"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
+    },
+    {
+      "rank": 16,
+      "id": "6HsjIddCDjQHW9GwIFLz22",
+      "name": "Acqua Santa",
+      "artists": [
+        "Shiva"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273bf0ba366b35b3a29f74c8c18"
+    },
+    {
+      "rank": 17,
+      "id": "1ZjXB8zCroH0K2D3HS3KYr",
+      "name": "Dal Dolore",
+      "artists": [
+        "DAYTONA KK"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b27307bcf71fd7d0e7139ef9a267"
     },
     {
       "rank": 18,
@@ -195,12 +195,16 @@
     },
     {
       "rank": 20,
-      "id": "0ALE0y4tBQCkgRIw9GRUmd",
-      "name": "Ti soffro",
+      "id": "2kg6Iin5TUKLfNWFVpoagK",
+      "name": "BENNY BLANCO (feat. Achille Lauro, Tony Boy, Simba La Rue)",
       "artists": [
-        "Sfera Ebbasta"
+        "Night Skinny",
+        "Achille Lauro",
+        "Tony Boy",
+        "Simba La Rue",
+        "FT Kings"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     }
   ],
   "top_artists": [
@@ -227,17 +231,17 @@
     },
     {
       "rank": 4,
-      "id": "3IW7ScrzXmPvZhB27hmfgy",
-      "name": "Jul",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebaa70253f73793a0ff061069e"
-    },
-    {
-      "rank": 5,
       "id": "0jdNdfi4vAuVi7a6cPDFBM",
       "name": "Lazza",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eba6fa9c526ac155d3dc888c25"
+    },
+    {
+      "rank": 5,
+      "id": "3IW7ScrzXmPvZhB27hmfgy",
+      "name": "Jul",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5ebaa70253f73793a0ff061069e"
     },
     {
       "rank": 6,
@@ -283,13 +287,20 @@
     },
     {
       "rank": 12,
+      "id": "4CuMwzDzEdlUJMEna38VQ0",
+      "name": "Dark Polo Gang",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb27ef01a02f53e0328aa034c6"
+    },
+    {
+      "rank": 13,
       "id": "6CKch2otN4SPznHf9ms5JF",
       "name": "Tony Effe",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebb28f356b0dafb29d5420aa20"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "6PsQc21YZU7WNfiODG69Qk",
       "name": "Tony Boy",
       "genres": [],
@@ -297,6 +308,115 @@
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-19T12:18:50.032Z",
+      "id": "55aJJZPGLrIjI0nYYb7Bul",
+      "name": "CANZONE D'ODIO (feat. Lil Baby)",
+      "artists": [
+        "Lazza",
+        "Lil Baby"
+      ]
+    },
+    {
+      "played_at": "2026-12-19T12:16:37.586Z",
+      "id": "2ySUSHhkltyM9LGaFbFXbj",
+      "name": "Soli A Milano (feat. Elodie)",
+      "artists": [
+        "Club Dogo",
+        "Elodie"
+      ]
+    },
+    {
+      "played_at": "2026-12-19T12:11:06.867Z",
+      "id": "6rxAqUW87sLqEpYN5TQS1B",
+      "name": "SENZA RUMORE (Concertos)",
+      "artists": [
+        "Lazza"
+      ]
+    },
+    {
+      "played_at": "2026-12-19T12:05:10.097Z",
+      "id": "11WjARz3hZxb08ru2M9RbN",
+      "name": "Diego Armando Maradona",
+      "artists": [
+        "Dark Polo Gang"
+      ]
+    },
+    {
+      "played_at": "2026-12-19T11:52:16.601Z",
+      "id": "1k98jczpVBUfMYrl17atud",
+      "name": "MEZZE VERITÀ (feat. Kid Yugi)",
+      "artists": [
+        "Lazza",
+        "Kid Yugi"
+      ]
+    },
+    {
+      "played_at": "2026-12-19T11:37:53.249Z",
+      "id": "4wGJBNpa87qZK3zv4XAmd6",
+      "name": "POVERO CON GLI SBATTI (feat. Promessa, Tedua) / STANDING OVATION (feat. Paky)",
+      "artists": [
+        "Night Skinny",
+        "Promessa",
+        "Tedua",
+        "Paky"
+      ]
+    },
+    {
+      "played_at": "2026-12-19T11:34:42.109Z",
+      "id": "4S8vx507OlHxh2jnWR8amD",
+      "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
+      "artists": [
+        "Night Skinny",
+        "Alkhazar",
+        "Guè",
+        "Speranza"
+      ]
+    },
+    {
+      "played_at": "2026-12-19T11:31:04.362Z",
+      "id": "2kg6Iin5TUKLfNWFVpoagK",
+      "name": "BENNY BLANCO (feat. Achille Lauro, Tony Boy, Simba La Rue)",
+      "artists": [
+        "Night Skinny",
+        "Achille Lauro",
+        "Tony Boy",
+        "Simba La Rue",
+        "FT Kings"
+      ]
+    },
+    {
+      "played_at": "2026-12-19T11:27:56.160Z",
+      "id": "3MnDwNKQcKWkWqIu1qzJXE",
+      "name": "CI SARÒ (feat. 22simba, Tedua)",
+      "artists": [
+        "Night Skinny",
+        "22simba",
+        "Tedua"
+      ]
+    },
+    {
+      "played_at": "2026-12-19T11:23:51.670Z",
+      "id": "5u1uqhYrZQNe1YtKhacr2a",
+      "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
+      "artists": [
+        "Night Skinny",
+        "Jake La Furia",
+        "Promessa",
+        "Frah Quintale"
+      ]
+    },
+    {
+      "played_at": "2026-12-19T11:21:01.061Z",
+      "id": "65mFtMgnv4Utz3sCipiGh6",
+      "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
+      "artists": [
+        "Night Skinny",
+        "Artie 5ive",
+        "Guè",
+        "Jake La Furia"
+      ]
+    },
     {
       "played_at": "2026-12-18T20:54:13.788Z",
       "id": "5W1mx7Oeg2HxmASrth1nTt",
@@ -689,102 +809,6 @@
         "Jake La Furia",
         "Promessa",
         "Frah Quintale"
-      ]
-    },
-    {
-      "played_at": "2026-12-16T06:41:40.199Z",
-      "id": "65mFtMgnv4Utz3sCipiGh6",
-      "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
-      "artists": [
-        "Night Skinny",
-        "Artie 5ive",
-        "Guè",
-        "Jake La Furia"
-      ]
-    },
-    {
-      "played_at": "2026-12-15T18:58:07.129Z",
-      "id": "3oy3zlF3GmElAhRjYt249m",
-      "name": "Escort Lover (feat. Guè)",
-      "artists": [
-        "Tony Effe",
-        "Guè"
-      ]
-    },
-    {
-      "played_at": "2026-12-15T18:57:12.147Z",
-      "id": "6V3qw2iQQuVYKx06PYYMhz",
-      "name": "Freestyle Extra",
-      "artists": [
-        "Bosca",
-        "Real Talk",
-        "Lazza"
-      ]
-    },
-    {
-      "played_at": "2026-12-15T14:39:02.345Z",
-      "id": "5x9LonDyHxGUO2VzfHJHLE",
-      "name": "COME VUOI",
-      "artists": [
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-15T14:34:27.967Z",
-      "id": "788C9y2A5GSzMZ3uRYStBl",
-      "name": "MOLOTOV",
-      "artists": [
-        "Lazza"
-      ]
-    },
-    {
-      "played_at": "2026-12-15T14:26:42.979Z",
-      "id": "27hxptJe6ggW4HFu5eED73",
-      "name": "1H",
-      "artists": [
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-15T14:24:21.975Z",
-      "id": "44igqinwL0GzbSEX4lovsi",
-      "name": "AUTORITÀ",
-      "artists": [
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-15T14:18:02.278Z",
-      "id": "4QHaWdrl7bdAhz72rb36rO",
-      "name": "Moncler",
-      "artists": [
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-15T14:14:21.791Z",
-      "id": "242NmD3BqOefyiOZQy2MT2",
-      "name": "VDLC",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-15T14:10:55.092Z",
-      "id": "1k98jczpVBUfMYrl17atud",
-      "name": "MEZZE VERITÀ (feat. Kid Yugi)",
-      "artists": [
-        "Lazza",
-        "Kid Yugi"
-      ]
-    },
-    {
-      "played_at": "2026-12-15T14:05:40.856Z",
-      "id": "0C27BPaTUjFJL07OLe9cKe",
-      "name": "Tropp La Trapp RMX (feat. RRARI DAL TACCO)",
-      "artists": [
-        "Young Hash",
-        "RRARI DAL TACCO"
       ]
     }
   ]
