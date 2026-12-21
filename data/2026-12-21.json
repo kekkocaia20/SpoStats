@@ -311,6 +311,45 @@
   ],
   "recently_played": [
     {
+      "played_at": "2026-12-21T10:41:48.522Z",
+      "id": "1k98jczpVBUfMYrl17atud",
+      "name": "MEZZE VERITÀ (feat. Kid Yugi)",
+      "artists": [
+        "Lazza",
+        "Kid Yugi"
+      ]
+    },
+    {
+      "played_at": "2026-12-21T10:40:46.417Z",
+      "id": "5u1uqhYrZQNe1YtKhacr2a",
+      "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
+      "artists": [
+        "Night Skinny",
+        "Jake La Furia",
+        "Promessa",
+        "Frah Quintale"
+      ]
+    },
+    {
+      "played_at": "2026-12-21T07:18:18.725Z",
+      "id": "1wg5RdKCJLPoVuyMmS8ssD",
+      "name": "Cash (feat. Lubi)",
+      "artists": [
+        "Boro",
+        "Lubi",
+        "Cocobeatz"
+      ]
+    },
+    {
+      "played_at": "2026-12-21T07:18:06.287Z",
+      "id": "2E32Pv8w20r6ZH4oFecxOf",
+      "name": "X CASO (feat. Sfera Ebbasta)",
+      "artists": [
+        "Geolier",
+        "Sfera Ebbasta"
+      ]
+    },
+    {
       "played_at": "2026-12-20T23:55:06.081Z",
       "id": "0FvfjiQZ5vEO4XLGX5Uubk",
       "name": "TOPBOY (feat. Noyz Narcos)",
@@ -730,44 +769,6 @@
         "Jake La Furia",
         "Promessa",
         "Frah Quintale"
-      ]
-    },
-    {
-      "played_at": "2026-12-18T13:37:45.604Z",
-      "id": "65mFtMgnv4Utz3sCipiGh6",
-      "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
-      "artists": [
-        "Night Skinny",
-        "Artie 5ive",
-        "Guè",
-        "Jake La Furia"
-      ]
-    },
-    {
-      "played_at": "2026-12-17T23:36:16.084Z",
-      "id": "3cO1eQbsIOXT6w9x0vXLNZ",
-      "name": "Je pète les plombs",
-      "artists": [
-        "Jul"
-      ]
-    },
-    {
-      "played_at": "2026-12-17T17:13:54.833Z",
-      "id": "7HqbdGlGwfLXfOFYpnNM9r",
-      "name": "FACIL FACIL",
-      "artists": [
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-17T17:11:38.395Z",
-      "id": "4wGJBNpa87qZK3zv4XAmd6",
-      "name": "POVERO CON GLI SBATTI (feat. Promessa, Tedua) / STANDING OVATION (feat. Paky)",
-      "artists": [
-        "Night Skinny",
-        "Promessa",
-        "Tedua",
-        "Paky"
       ]
     }
   ]
