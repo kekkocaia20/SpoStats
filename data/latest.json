@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "top_tracks": [
     {
       "rank": 1,
@@ -21,17 +21,6 @@
     },
     {
       "rank": 3,
-      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
-      "name": "Victory Lap (feat. Shiva, Geolier)",
-      "artists": [
-        "Sfera Ebbasta",
-        "Shiva",
-        "Geolier"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 4,
       "id": "65mFtMgnv4Utz3sCipiGh6",
       "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
       "artists": [
@@ -43,16 +32,18 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     },
     {
-      "rank": 5,
-      "id": "3yW1q3R4FglYD4dUs2JbCA",
-      "name": "Cose Nostalgiche",
+      "rank": 4,
+      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
+      "name": "Victory Lap (feat. Shiva, Geolier)",
       "artists": [
-        "Sfera Ebbasta"
+        "Sfera Ebbasta",
+        "Shiva",
+        "Geolier"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "183pr9DuHYgTwCI5OLCfk4",
       "name": "BADDIES IN HOLLANDA",
       "artists": [
@@ -62,13 +53,22 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b27332324413978b5569d0d3d999"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "60D27jhVYy14SZDFRcDJza",
       "name": "Paixão",
       "artists": [
         "Jul"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6"
+    },
+    {
+      "rank": 7,
+      "id": "3yW1q3R4FglYD4dUs2JbCA",
+      "name": "Cose Nostalgiche",
+      "artists": [
+        "Sfera Ebbasta"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
       "rank": 8,
@@ -114,6 +114,16 @@
     },
     {
       "rank": 12,
+      "id": "0wLCA75tmsos5ZcVzqHFQ1",
+      "name": "PARISIENNE",
+      "artists": [
+        "GIMS",
+        "La Mano 1.9"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2731b012e79a3124fad3af4355a"
+    },
+    {
+      "rank": 13,
       "id": "5u1uqhYrZQNe1YtKhacr2a",
       "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
       "artists": [
@@ -125,7 +135,7 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "6HsjIddCDjQHW9GwIFLz22",
       "name": "Acqua Santa",
       "artists": [
@@ -134,23 +144,13 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b273bf0ba366b35b3a29f74c8c18"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "1ZjXB8zCroH0K2D3HS3KYr",
       "name": "Dal Dolore",
       "artists": [
         "DAYTONA KK"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b27307bcf71fd7d0e7139ef9a267"
-    },
-    {
-      "rank": 15,
-      "id": "0wLCA75tmsos5ZcVzqHFQ1",
-      "name": "PARISIENNE",
-      "artists": [
-        "GIMS",
-        "La Mano 1.9"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2731b012e79a3124fad3af4355a"
     },
     {
       "rank": 16,
@@ -173,15 +173,6 @@
     },
     {
       "rank": 18,
-      "id": "1WM7v9ZYHlo8jGT8iObOhw",
-      "name": "Non guardarmi così",
-      "artists": [
-        "Sfera Ebbasta"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 19,
       "id": "1k98jczpVBUfMYrl17atud",
       "name": "MEZZE VERITÀ (feat. Kid Yugi)",
       "artists": [
@@ -189,6 +180,15 @@
         "Kid Yugi"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b27390d7f08f5345410e0efff330"
+    },
+    {
+      "rank": 19,
+      "id": "1WM7v9ZYHlo8jGT8iObOhw",
+      "name": "Non guardarmi così",
+      "artists": [
+        "Sfera Ebbasta"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
       "rank": 20,
@@ -310,6 +310,15 @@
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-21T22:43:25.648Z",
+      "id": "3igbfkHq3s5wGMvC8iAscj",
+      "name": "PARISIENNE",
+      "artists": [
+        "GIMS",
+        "La Mano 1.9"
+      ]
+    },
     {
       "played_at": "2026-12-21T10:41:48.522Z",
       "id": "1k98jczpVBUfMYrl17atud",
@@ -758,17 +767,6 @@
         "Night Skinny",
         "22simba",
         "Tedua"
-      ]
-    },
-    {
-      "played_at": "2026-12-18T13:40:36.242Z",
-      "id": "5u1uqhYrZQNe1YtKhacr2a",
-      "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
-      "artists": [
-        "Night Skinny",
-        "Jake La Furia",
-        "Promessa",
-        "Frah Quintale"
       ]
     }
   ]
