@@ -3,8 +3,8 @@
   "top_tracks": [
     {
       "rank": 1,
-      "id": "2PGcxFm284PpdW3xAbxt1h",
-      "name": "Purosangue",
+      "id": "1A19Rhn0eiTnzv5roFgXXU",
+      "name": "Account",
       "artists": [
         "Sfera Ebbasta"
       ],
@@ -12,8 +12,8 @@
     },
     {
       "rank": 2,
-      "id": "1A19Rhn0eiTnzv5roFgXXU",
-      "name": "Account",
+      "id": "2PGcxFm284PpdW3xAbxt1h",
+      "name": "Purosangue",
       "artists": [
         "Sfera Ebbasta"
       ],
@@ -63,12 +63,13 @@
     },
     {
       "rank": 7,
-      "id": "3yW1q3R4FglYD4dUs2JbCA",
-      "name": "Cose Nostalgiche",
+      "id": "0wLCA75tmsos5ZcVzqHFQ1",
+      "name": "PARISIENNE",
       "artists": [
-        "Sfera Ebbasta"
+        "GIMS",
+        "La Mano 1.9"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2731b012e79a3124fad3af4355a"
     },
     {
       "rank": 8,
@@ -114,13 +115,12 @@
     },
     {
       "rank": 12,
-      "id": "0wLCA75tmsos5ZcVzqHFQ1",
-      "name": "PARISIENNE",
+      "id": "3yW1q3R4FglYD4dUs2JbCA",
+      "name": "Cose Nostalgiche",
       "artists": [
-        "GIMS",
-        "La Mano 1.9"
+        "Sfera Ebbasta"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2731b012e79a3124fad3af4355a"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
       "rank": 13,
@@ -154,13 +154,13 @@
     },
     {
       "rank": 16,
-      "id": "3CK6Hf2IXtwKVbr7ZdnLjF",
-      "name": "Ti ricordi (feat. Ghali)",
+      "id": "1k98jczpVBUfMYrl17atud",
+      "name": "MEZZE VERITÀ (feat. Kid Yugi)",
       "artists": [
-        "Sfera Ebbasta",
-        "Ghali"
+        "Lazza",
+        "Kid Yugi"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b27390d7f08f5345410e0efff330"
     },
     {
       "rank": 17,
@@ -173,31 +173,34 @@
     },
     {
       "rank": 18,
-      "id": "1k98jczpVBUfMYrl17atud",
-      "name": "MEZZE VERITÀ (feat. Kid Yugi)",
+      "id": "3CK6Hf2IXtwKVbr7ZdnLjF",
+      "name": "Ti ricordi (feat. Ghali)",
       "artists": [
-        "Lazza",
-        "Kid Yugi"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b27390d7f08f5345410e0efff330"
-    },
-    {
-      "rank": 19,
-      "id": "1WM7v9ZYHlo8jGT8iObOhw",
-      "name": "Non guardarmi così",
-      "artists": [
-        "Sfera Ebbasta"
+        "Sfera Ebbasta",
+        "Ghali"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "3MnDwNKQcKWkWqIu1qzJXE",
       "name": "CI SARÒ (feat. 22simba, Tedua)",
       "artists": [
         "Night Skinny",
         "22simba",
         "Tedua"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
+    },
+    {
+      "rank": 20,
+      "id": "4wGJBNpa87qZK3zv4XAmd6",
+      "name": "POVERO CON GLI SBATTI (feat. Promessa, Tedua) / STANDING OVATION (feat. Paky)",
+      "artists": [
+        "Night Skinny",
+        "Promessa",
+        "Tedua",
+        "Paky"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     }
@@ -233,24 +236,24 @@
     },
     {
       "rank": 5,
+      "id": "7guDJrEfX3qb6FEbdPA5qi",
+      "name": "Stevie Wonder",
+      "genres": [],
+      "image": "https://i.scdn.co/image/c59faacbed7aa770266bad048660810eca204108"
+    },
+    {
+      "rank": 6,
       "id": "3IW7ScrzXmPvZhB27hmfgy",
       "name": "Jul",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebaa70253f73793a0ff061069e"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "59ZjXKy0c97P7681qe7Tsq",
       "name": "Issah",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb69d7f4097eaba5208166dd85"
-    },
-    {
-      "rank": 7,
-      "id": "7guDJrEfX3qb6FEbdPA5qi",
-      "name": "Stevie Wonder",
-      "genres": [],
-      "image": "https://i.scdn.co/image/c59faacbed7aa770266bad048660810eca204108"
     },
     {
       "rank": 8,
@@ -282,27 +285,41 @@
     },
     {
       "rank": 12,
+      "id": "0GOx72r5AAEKRGQFn3xqXK",
+      "name": "GIMS",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb77144f838397a467e807df65"
+    },
+    {
+      "rank": 13,
       "id": "0YPIovtLh5msFPFuCcn30R",
       "name": "CHO",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebfdb752f11d7c8ed3cf4dbc8a"
     },
     {
-      "rank": 13,
+      "rank": 14,
+      "id": "3DzRZC35HaSRnc4VrIbYYX",
+      "name": "Young Hash",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5ebe852416ae7be4e38d17cc9c8"
+    },
+    {
+      "rank": 15,
       "id": "4CuMwzDzEdlUJMEna38VQ0",
       "name": "Dark Polo Gang",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb27ef01a02f53e0328aa034c6"
     },
     {
-      "rank": 14,
+      "rank": 16,
       "id": "6CKch2otN4SPznHf9ms5JF",
       "name": "Tony Effe",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebb28f356b0dafb29d5420aa20"
     },
     {
-      "rank": 15,
+      "rank": 17,
       "id": "6PsQc21YZU7WNfiODG69Qk",
       "name": "Tony Boy",
       "genres": [],
@@ -310,6 +327,77 @@
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-22T17:35:45.615Z",
+      "id": "2Q4mwPVCB1mtFDnH0R6YqH",
+      "name": "Baghdad (feat. Kid Yugi)",
+      "artists": [
+        "Young Hash",
+        "Mothz",
+        "Ksub",
+        "Kid Yugi"
+      ]
+    },
+    {
+      "played_at": "2026-12-22T17:33:01.620Z",
+      "id": "6A2dRDIBolKdUxbPmTHz4W",
+      "name": "no vabbè (feat. Lazza)",
+      "artists": [
+        "Rose Villain",
+        "Lazza"
+      ]
+    },
+    {
+      "played_at": "2026-12-22T17:29:35.300Z",
+      "id": "4hZAxSYVhaiFousCQM8LFc",
+      "name": "Morto Mai (Piano Solo)",
+      "artists": [
+        "Lazza"
+      ]
+    },
+    {
+      "played_at": "2026-12-22T17:25:48.203Z",
+      "id": "2Z7sJKCxTH94KCRxJTd4O7",
+      "name": "SENZA RUMORE",
+      "artists": [
+        "Lazza"
+      ]
+    },
+    {
+      "played_at": "2026-12-22T17:21:58.541Z",
+      "id": "1k98jczpVBUfMYrl17atud",
+      "name": "MEZZE VERITÀ (feat. Kid Yugi)",
+      "artists": [
+        "Lazza",
+        "Kid Yugi"
+      ]
+    },
+    {
+      "played_at": "2026-12-22T17:06:29.999Z",
+      "id": "3igbfkHq3s5wGMvC8iAscj",
+      "name": "PARISIENNE",
+      "artists": [
+        "GIMS",
+        "La Mano 1.9"
+      ]
+    },
+    {
+      "played_at": "2026-12-22T16:46:40.875Z",
+      "id": "3X2DWkLXNVGCMxB23Zeg7I",
+      "name": "Master Blaster (Jammin')",
+      "artists": [
+        "Stevie Wonder"
+      ]
+    },
+    {
+      "played_at": "2026-12-22T07:13:58.196Z",
+      "id": "3igbfkHq3s5wGMvC8iAscj",
+      "name": "PARISIENNE",
+      "artists": [
+        "GIMS",
+        "La Mano 1.9"
+      ]
+    },
     {
       "played_at": "2026-12-21T22:43:25.648Z",
       "id": "3igbfkHq3s5wGMvC8iAscj",
@@ -692,81 +780,6 @@
       "artists": [
         "Lazza",
         "Kid Yugi"
-      ]
-    },
-    {
-      "played_at": "2026-12-18T18:55:51.806Z",
-      "id": "1A19Rhn0eiTnzv5roFgXXU",
-      "name": "Account",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-18T18:46:43.957Z",
-      "id": "1k98jczpVBUfMYrl17atud",
-      "name": "MEZZE VERITÀ (feat. Kid Yugi)",
-      "artists": [
-        "Lazza",
-        "Kid Yugi"
-      ]
-    },
-    {
-      "played_at": "2026-12-18T18:39:15.128Z",
-      "id": "4Ei5UKmtvaao99dcwu7Ymb",
-      "name": "ABITUDINE",
-      "artists": [
-        "Lazza"
-      ]
-    },
-    {
-      "played_at": "2026-12-18T14:08:43.816Z",
-      "id": "3mi8Wq9c5515s6AFQmuWBZ",
-      "name": "Marseillais",
-      "artists": [
-        "Jul"
-      ]
-    },
-    {
-      "played_at": "2026-12-18T13:58:23.832Z",
-      "id": "1k98jczpVBUfMYrl17atud",
-      "name": "MEZZE VERITÀ (feat. Kid Yugi)",
-      "artists": [
-        "Lazza",
-        "Kid Yugi"
-      ]
-    },
-    {
-      "played_at": "2026-12-18T13:51:37.379Z",
-      "id": "4S8vx507OlHxh2jnWR8amD",
-      "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
-      "artists": [
-        "Night Skinny",
-        "Alkhazar",
-        "Guè",
-        "Speranza"
-      ]
-    },
-    {
-      "played_at": "2026-12-18T13:47:59.814Z",
-      "id": "2kg6Iin5TUKLfNWFVpoagK",
-      "name": "BENNY BLANCO (feat. Achille Lauro, Tony Boy, Simba La Rue)",
-      "artists": [
-        "Night Skinny",
-        "Achille Lauro",
-        "Tony Boy",
-        "Simba La Rue",
-        "FT Kings"
-      ]
-    },
-    {
-      "played_at": "2026-12-18T13:44:40.676Z",
-      "id": "3MnDwNKQcKWkWqIu1qzJXE",
-      "name": "CI SARÒ (feat. 22simba, Tedua)",
-      "artists": [
-        "Night Skinny",
-        "22simba",
-        "Tedua"
       ]
     }
   ]
