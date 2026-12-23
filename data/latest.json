@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "top_tracks": [
     {
       "rank": 1,
@@ -115,15 +115,6 @@
     },
     {
       "rank": 12,
-      "id": "3yW1q3R4FglYD4dUs2JbCA",
-      "name": "Cose Nostalgiche",
-      "artists": [
-        "Sfera Ebbasta"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 13,
       "id": "5u1uqhYrZQNe1YtKhacr2a",
       "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
       "artists": [
@@ -135,7 +126,7 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "6HsjIddCDjQHW9GwIFLz22",
       "name": "Acqua Santa",
       "artists": [
@@ -144,13 +135,22 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b273bf0ba366b35b3a29f74c8c18"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "1ZjXB8zCroH0K2D3HS3KYr",
       "name": "Dal Dolore",
       "artists": [
         "DAYTONA KK"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b27307bcf71fd7d0e7139ef9a267"
+    },
+    {
+      "rank": 15,
+      "id": "3yW1q3R4FglYD4dUs2JbCA",
+      "name": "Cose Nostalgiche",
+      "artists": [
+        "Sfera Ebbasta"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
       "rank": 16,
@@ -164,12 +164,14 @@
     },
     {
       "rank": 17,
-      "id": "5enru95abMUdvoZGqaWqjL",
-      "name": "800 cv",
+      "id": "3MnDwNKQcKWkWqIu1qzJXE",
+      "name": "CI SARÒ (feat. 22simba, Tedua)",
       "artists": [
-        "Sfera Ebbasta"
+        "Night Skinny",
+        "22simba",
+        "Tedua"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     },
     {
       "rank": 18,
@@ -183,14 +185,12 @@
     },
     {
       "rank": 19,
-      "id": "3MnDwNKQcKWkWqIu1qzJXE",
-      "name": "CI SARÒ (feat. 22simba, Tedua)",
+      "id": "5enru95abMUdvoZGqaWqjL",
+      "name": "800 cv",
       "artists": [
-        "Night Skinny",
-        "22simba",
-        "Tedua"
+        "Sfera Ebbasta"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
       "rank": 20,
@@ -327,6 +327,39 @@
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-22T22:41:13.631Z",
+      "id": "7wOgZ1otoKYDvKyQKP1sNZ",
+      "name": "Laboratoire",
+      "artists": [
+        "Werenoi"
+      ]
+    },
+    {
+      "played_at": "2026-12-22T22:40:16.311Z",
+      "id": "36sechlCLEmV6QHNt8ryrF",
+      "name": "LOCO",
+      "artists": [
+        "GIMS",
+        "Lossa"
+      ]
+    },
+    {
+      "played_at": "2026-12-22T22:23:22.870Z",
+      "id": "3X2DWkLXNVGCMxB23Zeg7I",
+      "name": "Master Blaster (Jammin')",
+      "artists": [
+        "Stevie Wonder"
+      ]
+    },
+    {
+      "played_at": "2026-12-22T17:36:55.200Z",
+      "id": "5MJc4IVIt17xEt6angtZcq",
+      "name": "BUIO DAVANTI",
+      "artists": [
+        "Lazza"
+      ]
+    },
     {
       "played_at": "2026-12-22T17:35:45.615Z",
       "id": "2Q4mwPVCB1mtFDnH0R6YqH",
@@ -745,41 +778,6 @@
       "name": "Per sempre sì",
       "artists": [
         "Sal Da Vinci"
-      ]
-    },
-    {
-      "played_at": "2026-12-18T19:12:35.549Z",
-      "id": "5IbrGxWxB427KJEDrphgRN",
-      "name": "Vorrei (feat. Lazza)",
-      "artists": [
-        "Shiva",
-        "Lazza"
-      ]
-    },
-    {
-      "played_at": "2026-12-18T19:11:43.208Z",
-      "id": "79wDKThuLEgiQwJ0onVs3s",
-      "name": "Perdono (feat. Shiva)",
-      "artists": [
-        "Tony Boy",
-        "Shiva"
-      ]
-    },
-    {
-      "played_at": "2026-12-18T19:06:48.527Z",
-      "id": "6rxAqUW87sLqEpYN5TQS1B",
-      "name": "SENZA RUMORE (Concertos)",
-      "artists": [
-        "Lazza"
-      ]
-    },
-    {
-      "played_at": "2026-12-18T19:02:51.621Z",
-      "id": "1k98jczpVBUfMYrl17atud",
-      "name": "MEZZE VERITÀ (feat. Kid Yugi)",
-      "artists": [
-        "Lazza",
-        "Kid Yugi"
       ]
     }
   ]
