@@ -62,6 +62,18 @@
     },
     {
       "rank": 7,
+      "id": "4S8vx507OlHxh2jnWR8amD",
+      "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
+      "artists": [
+        "Night Skinny",
+        "Alkhazar",
+        "Guè",
+        "Speranza"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
+    },
+    {
+      "rank": 8,
       "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
       "name": "Victory Lap (feat. Shiva, Geolier)",
       "artists": [
@@ -72,7 +84,7 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "1QByOvEjCWw5rWd5NAlVev",
       "name": "BADDIE ANTHEM (feat. KM)",
       "artists": [
@@ -80,18 +92,6 @@
         "KM"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b27309849bc76ecb6892a748de45"
-    },
-    {
-      "rank": 9,
-      "id": "4S8vx507OlHxh2jnWR8amD",
-      "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
-      "artists": [
-        "Night Skinny",
-        "Alkhazar",
-        "Guè",
-        "Speranza"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     },
     {
       "rank": 10,
@@ -136,16 +136,6 @@
     },
     {
       "rank": 14,
-      "id": "0cnt8TurPDB0URgPEFPT39",
-      "name": "EMANUELE E ANDREA (feat. Shiva)",
-      "artists": [
-        "Geolier",
-        "Shiva"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f3a372869f049effdc61ccbf"
-    },
-    {
-      "rank": 15,
       "id": "1ZjXB8zCroH0K2D3HS3KYr",
       "name": "Dal Dolore",
       "artists": [
@@ -154,13 +144,23 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b27307bcf71fd7d0e7139ef9a267"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "3yW1q3R4FglYD4dUs2JbCA",
       "name": "Cose Nostalgiche",
       "artists": [
         "Sfera Ebbasta"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
+      "rank": 16,
+      "id": "0cnt8TurPDB0URgPEFPT39",
+      "name": "EMANUELE E ANDREA (feat. Shiva)",
+      "artists": [
+        "Geolier",
+        "Shiva"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f3a372869f049effdc61ccbf"
     },
     {
       "rank": 17,
@@ -175,15 +175,6 @@
     },
     {
       "rank": 18,
-      "id": "5enru95abMUdvoZGqaWqjL",
-      "name": "800 cv",
-      "artists": [
-        "Sfera Ebbasta"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 19,
       "id": "4wGJBNpa87qZK3zv4XAmd6",
       "name": "POVERO CON GLI SBATTI (feat. Promessa, Tedua) / STANDING OVATION (feat. Paky)",
       "artists": [
@@ -195,12 +186,24 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     },
     {
-      "rank": 20,
-      "id": "3CK6Hf2IXtwKVbr7ZdnLjF",
-      "name": "Ti ricordi (feat. Ghali)",
+      "rank": 19,
+      "id": "2kg6Iin5TUKLfNWFVpoagK",
+      "name": "BENNY BLANCO (feat. Achille Lauro, Tony Boy, Simba La Rue)",
       "artists": [
-        "Sfera Ebbasta",
-        "Ghali"
+        "Night Skinny",
+        "Achille Lauro",
+        "Tony Boy",
+        "Simba La Rue",
+        "FT Kings"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
+    },
+    {
+      "rank": 20,
+      "id": "5enru95abMUdvoZGqaWqjL",
+      "name": "800 cv",
+      "artists": [
+        "Sfera Ebbasta"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     }
@@ -320,6 +323,48 @@
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-24T12:42:10.063Z",
+      "id": "1agLiWjSBYSTsKZLudOunC",
+      "name": "Shake Body",
+      "artists": [
+        "Skales"
+      ]
+    },
+    {
+      "played_at": "2026-12-24T11:26:12.236Z",
+      "id": "3NlLmKBJozwoi0k03Feb1N",
+      "name": "Isn't She Lovely",
+      "artists": [
+        "Stevie Wonder"
+      ]
+    },
+    {
+      "played_at": "2026-12-24T06:53:23.969Z",
+      "id": "6NjYhDWaI8jKgcSU0ZsJuz",
+      "name": "Master Blaster (Jammin')",
+      "artists": [
+        "Stevie Wonder"
+      ]
+    },
+    {
+      "played_at": "2026-12-24T06:47:11.791Z",
+      "id": "5C4Rolkoq8kqcsUibowcOu",
+      "name": "Sir Duke",
+      "artists": [
+        "Stevie Wonder"
+      ]
+    },
+    {
+      "played_at": "2026-12-23T23:28:59.449Z",
+      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
+      "name": "Victory Lap (feat. Shiva, Geolier)",
+      "artists": [
+        "Sfera Ebbasta",
+        "Shiva",
+        "Geolier"
+      ]
+    },
     {
       "played_at": "2026-12-23T23:27:03.040Z",
       "id": "1A19Rhn0eiTnzv5roFgXXU",
@@ -714,51 +759,6 @@
       "artists": [
         "Lazza",
         "Kid Yugi"
-      ]
-    },
-    {
-      "played_at": "2026-12-19T18:33:27.598Z",
-      "id": "1mkBx5wejPP9j4TVdcUQny",
-      "name": "NON SEI PIÙ TU (feat. Lazza)",
-      "artists": [
-        "Geolier",
-        "Lazza"
-      ]
-    },
-    {
-      "played_at": "2026-12-19T18:30:27.054Z",
-      "id": "1k98jczpVBUfMYrl17atud",
-      "name": "MEZZE VERITÀ (feat. Kid Yugi)",
-      "artists": [
-        "Lazza",
-        "Kid Yugi"
-      ]
-    },
-    {
-      "played_at": "2026-12-19T18:19:15.471Z",
-      "id": "3igbfkHq3s5wGMvC8iAscj",
-      "name": "PARISIENNE",
-      "artists": [
-        "GIMS",
-        "La Mano 1.9"
-      ]
-    },
-    {
-      "played_at": "2026-12-19T12:18:50.032Z",
-      "id": "55aJJZPGLrIjI0nYYb7Bul",
-      "name": "CANZONE D'ODIO (feat. Lil Baby)",
-      "artists": [
-        "Lazza",
-        "Lil Baby"
-      ]
-    },
-    {
-      "played_at": "2026-12-19T12:16:37.586Z",
-      "id": "2ySUSHhkltyM9LGaFbFXbj",
-      "name": "Soli A Milano (feat. Elodie)",
-      "artists": [
-        "Club Dogo",
-        "Elodie"
       ]
     }
   ]
