@@ -12,15 +12,6 @@
     },
     {
       "rank": 2,
-      "id": "2PGcxFm284PpdW3xAbxt1h",
-      "name": "Purosangue",
-      "artists": [
-        "Sfera Ebbasta"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 3,
       "id": "0wLCA75tmsos5ZcVzqHFQ1",
       "name": "PARISIENNE",
       "artists": [
@@ -30,7 +21,7 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2731b012e79a3124fad3af4355a"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "id": "65mFtMgnv4Utz3sCipiGh6",
       "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
       "artists": [
@@ -40,6 +31,15 @@
         "Jake La Furia"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
+    },
+    {
+      "rank": 4,
+      "id": "2PGcxFm284PpdW3xAbxt1h",
+      "name": "Purosangue",
+      "artists": [
+        "Sfera Ebbasta"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
       "rank": 5,
@@ -232,17 +232,17 @@
     },
     {
       "rank": 4,
-      "id": "7guDJrEfX3qb6FEbdPA5qi",
-      "name": "Stevie Wonder",
-      "genres": [],
-      "image": "https://i.scdn.co/image/c59faacbed7aa770266bad048660810eca204108"
-    },
-    {
-      "rank": 5,
       "id": "27LlKWxS3KXW7RRAxN5S8s",
       "name": "Geolier",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb06a6abf684cb58e0f91ff340"
+    },
+    {
+      "rank": 5,
+      "id": "7guDJrEfX3qb6FEbdPA5qi",
+      "name": "Stevie Wonder",
+      "genres": [],
+      "image": "https://i.scdn.co/image/c59faacbed7aa770266bad048660810eca204108"
     },
     {
       "rank": 6,
@@ -309,13 +309,20 @@
     },
     {
       "rank": 15,
+      "id": "3LvwPiJQJ0da0GurKMToV0",
+      "name": "Baby Gang",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb8edcd3fe24d4d37ed6c7c3c0"
+    },
+    {
+      "rank": 16,
       "id": "4CuMwzDzEdlUJMEna38VQ0",
       "name": "Dark Polo Gang",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb27ef01a02f53e0328aa034c6"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": "6CKch2otN4SPznHf9ms5JF",
       "name": "Tony Effe",
       "genres": [],
@@ -323,6 +330,32 @@
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-25T12:00:11.771Z",
+      "id": "5eqZTkbRgfNphFukrFELXV",
+      "name": "P'FORZ",
+      "artists": [
+        "Geolier"
+      ]
+    },
+    {
+      "played_at": "2026-12-25T11:48:44.865Z",
+      "id": "2jTBeAiQJjzR06f8xXH2FB",
+      "name": "RIONE DI DOMENICA",
+      "artists": [
+        "Geolier"
+      ]
+    },
+    {
+      "played_at": "2026-12-25T11:42:22.239Z",
+      "id": "0TK60zhllub2uzbpkckwiD",
+      "name": "Assistente Sociale (feat. Simba La Rue)",
+      "artists": [
+        "Baby Gang",
+        "Higashi",
+        "Simba La Rue"
+      ]
+    },
     {
       "played_at": "2026-12-25T00:33:24.702Z",
       "id": "3igbfkHq3s5wGMvC8iAscj",
@@ -735,32 +768,6 @@
       "name": "Morto Mai (Piano Solo)",
       "artists": [
         "Lazza"
-      ]
-    },
-    {
-      "played_at": "2026-12-20T19:44:34.054Z",
-      "id": "1k98jczpVBUfMYrl17atud",
-      "name": "MEZZE VERITÀ (feat. Kid Yugi)",
-      "artists": [
-        "Lazza",
-        "Kid Yugi"
-      ]
-    },
-    {
-      "played_at": "2026-12-20T19:36:02.685Z",
-      "id": "3igbfkHq3s5wGMvC8iAscj",
-      "name": "PARISIENNE",
-      "artists": [
-        "GIMS",
-        "La Mano 1.9"
-      ]
-    },
-    {
-      "played_at": "2026-12-20T00:19:24.666Z",
-      "id": "5C4Rolkoq8kqcsUibowcOu",
-      "name": "Sir Duke",
-      "artists": [
-        "Stevie Wonder"
       ]
     }
   ]
