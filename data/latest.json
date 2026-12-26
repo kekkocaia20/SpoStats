@@ -84,17 +84,6 @@
     },
     {
       "rank": 9,
-      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
-      "name": "Victory Lap (feat. Shiva, Geolier)",
-      "artists": [
-        "Sfera Ebbasta",
-        "Shiva",
-        "Geolier"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 10,
       "id": "5u1uqhYrZQNe1YtKhacr2a",
       "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
       "artists": [
@@ -106,7 +95,7 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "1k98jczpVBUfMYrl17atud",
       "name": "MEZZE VERITÀ (feat. Kid Yugi)",
       "artists": [
@@ -116,13 +105,24 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b27390d7f08f5345410e0efff330"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "6HsjIddCDjQHW9GwIFLz22",
       "name": "Acqua Santa",
       "artists": [
         "Shiva"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273bf0ba366b35b3a29f74c8c18"
+    },
+    {
+      "rank": 12,
+      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
+      "name": "Victory Lap (feat. Shiva, Geolier)",
+      "artists": [
+        "Sfera Ebbasta",
+        "Shiva",
+        "Geolier"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
       "rank": 13,
@@ -135,16 +135,6 @@
     },
     {
       "rank": 14,
-      "id": "5YHHKmrMGrgPK1rnHS9Oag",
-      "name": "BADBAD",
-      "artists": [
-        "Noano",
-        "KM"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273070593ccbe5c81e1e16aa73f"
-    },
-    {
-      "rank": 15,
       "id": "3MnDwNKQcKWkWqIu1qzJXE",
       "name": "CI SARÒ (feat. 22simba, Tedua)",
       "artists": [
@@ -155,26 +145,17 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     },
     {
+      "rank": 15,
+      "id": "5YHHKmrMGrgPK1rnHS9Oag",
+      "name": "BADBAD",
+      "artists": [
+        "Noano",
+        "KM"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273070593ccbe5c81e1e16aa73f"
+    },
+    {
       "rank": 16,
-      "id": "0cnt8TurPDB0URgPEFPT39",
-      "name": "EMANUELE E ANDREA (feat. Shiva)",
-      "artists": [
-        "Geolier",
-        "Shiva"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f3a372869f049effdc61ccbf"
-    },
-    {
-      "rank": 17,
-      "id": "3yW1q3R4FglYD4dUs2JbCA",
-      "name": "Cose Nostalgiche",
-      "artists": [
-        "Sfera Ebbasta"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 18,
       "id": "4wGJBNpa87qZK3zv4XAmd6",
       "name": "POVERO CON GLI SBATTI (feat. Promessa, Tedua) / STANDING OVATION (feat. Paky)",
       "artists": [
@@ -184,6 +165,25 @@
         "Paky"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
+    },
+    {
+      "rank": 17,
+      "id": "0cnt8TurPDB0URgPEFPT39",
+      "name": "EMANUELE E ANDREA (feat. Shiva)",
+      "artists": [
+        "Geolier",
+        "Shiva"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f3a372869f049effdc61ccbf"
+    },
+    {
+      "rank": 18,
+      "id": "3yW1q3R4FglYD4dUs2JbCA",
+      "name": "Cose Nostalgiche",
+      "artists": [
+        "Sfera Ebbasta"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
       "rank": 19,
@@ -200,12 +200,12 @@
     },
     {
       "rank": 20,
-      "id": "5enru95abMUdvoZGqaWqjL",
-      "name": "800 cv",
+      "id": "4p8U0Nls3dmfb25GuXKuTB",
+      "name": "ME LO MERITO",
       "artists": [
-        "Sfera Ebbasta"
+        "Don Pero"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2739083b31ffc094cd569420980"
     }
   ],
   "top_artists": [
@@ -330,6 +330,16 @@
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-26T10:43:49.296Z",
+      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
+      "name": "Victory Lap (feat. Shiva, Geolier)",
+      "artists": [
+        "Sfera Ebbasta",
+        "Shiva",
+        "Geolier"
+      ]
+    },
     {
       "played_at": "2026-12-25T12:00:11.771Z",
       "id": "5eqZTkbRgfNphFukrFELXV",
@@ -760,14 +770,6 @@
       "artists": [
         "Club Dogo",
         "Elodie"
-      ]
-    },
-    {
-      "played_at": "2026-12-20T19:47:15.002Z",
-      "id": "4hZAxSYVhaiFousCQM8LFc",
-      "name": "Morto Mai (Piano Solo)",
-      "artists": [
-        "Lazza"
       ]
     }
   ]
