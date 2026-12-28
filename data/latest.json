@@ -13,6 +13,18 @@
     },
     {
       "rank": 2,
+      "id": "4S8vx507OlHxh2jnWR8amD",
+      "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
+      "artists": [
+        "Night Skinny",
+        "Alkhazar",
+        "Guè",
+        "Speranza"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
+    },
+    {
+      "rank": 3,
       "id": "1A19Rhn0eiTnzv5roFgXXU",
       "name": "Account",
       "artists": [
@@ -21,7 +33,7 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "65mFtMgnv4Utz3sCipiGh6",
       "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
       "artists": [
@@ -29,18 +41,6 @@
         "Artie 5ive",
         "Guè",
         "Jake La Furia"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
-    },
-    {
-      "rank": 4,
-      "id": "4S8vx507OlHxh2jnWR8amD",
-      "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
-      "artists": [
-        "Night Skinny",
-        "Alkhazar",
-        "Guè",
-        "Speranza"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     },
@@ -65,15 +65,6 @@
     },
     {
       "rank": 7,
-      "id": "2PGcxFm284PpdW3xAbxt1h",
-      "name": "Purosangue",
-      "artists": [
-        "Sfera Ebbasta"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 8,
       "id": "1QByOvEjCWw5rWd5NAlVev",
       "name": "BADDIE ANTHEM (feat. KM)",
       "artists": [
@@ -83,7 +74,7 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b27309849bc76ecb6892a748de45"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "1k98jczpVBUfMYrl17atud",
       "name": "MEZZE VERITÀ (feat. Kid Yugi)",
       "artists": [
@@ -91,6 +82,15 @@
         "Kid Yugi"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b27390d7f08f5345410e0efff330"
+    },
+    {
+      "rank": 9,
+      "id": "2PGcxFm284PpdW3xAbxt1h",
+      "name": "Purosangue",
+      "artists": [
+        "Sfera Ebbasta"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
       "rank": 10,
@@ -146,13 +146,12 @@
     },
     {
       "rank": 15,
-      "id": "5YHHKmrMGrgPK1rnHS9Oag",
-      "name": "BADBAD",
+      "id": "2zZxAdLZf3hhJHboKBMm29",
+      "name": "NINAO",
       "artists": [
-        "Noano",
-        "KM"
+        "GIMS"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273070593ccbe5c81e1e16aa73f"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2731b012e79a3124fad3af4355a"
     },
     {
       "rank": 16,
@@ -190,21 +189,22 @@
     },
     {
       "rank": 19,
-      "id": "2zZxAdLZf3hhJHboKBMm29",
-      "name": "NINAO",
+      "id": "5YHHKmrMGrgPK1rnHS9Oag",
+      "name": "BADBAD",
       "artists": [
-        "GIMS"
+        "Noano",
+        "KM"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2731b012e79a3124fad3af4355a"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273070593ccbe5c81e1e16aa73f"
     },
     {
       "rank": 20,
-      "id": "3yW1q3R4FglYD4dUs2JbCA",
-      "name": "Cose Nostalgiche",
+      "id": "6NjYhDWaI8jKgcSU0ZsJuz",
+      "name": "Master Blaster (Jammin')",
       "artists": [
-        "Sfera Ebbasta"
+        "Stevie Wonder"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273ee3d8573b47a75a0d8233b39"
     }
   ],
   "top_artists": [
@@ -252,24 +252,24 @@
     },
     {
       "rank": 7,
-      "id": "59ZjXKy0c97P7681qe7Tsq",
-      "name": "Issah",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb69d7f4097eaba5208166dd85"
-    },
-    {
-      "rank": 8,
       "id": "5eDdy8QxB47JsLASK2FI1m",
       "name": "Noano",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb43e2f3717c792fba5101f53f"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "5027tm2USoMfZicCl3mYFw",
       "name": "DAYTONA KK",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb6ada84c8c7f5334fbaa3d204"
+    },
+    {
+      "rank": 9,
+      "id": "59ZjXKy0c97P7681qe7Tsq",
+      "name": "Issah",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb69d7f4097eaba5208166dd85"
     },
     {
       "rank": 10,
@@ -294,41 +294,111 @@
     },
     {
       "rank": 13,
+      "id": "3DzRZC35HaSRnc4VrIbYYX",
+      "name": "Young Hash",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5ebe852416ae7be4e38d17cc9c8"
+    },
+    {
+      "rank": 14,
       "id": "3LvwPiJQJ0da0GurKMToV0",
       "name": "Baby Gang",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb8edcd3fe24d4d37ed6c7c3c0"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "6CKch2otN4SPznHf9ms5JF",
       "name": "Tony Effe",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebb28f356b0dafb29d5420aa20"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "6PsQc21YZU7WNfiODG69Qk",
       "name": "Tony Boy",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb547e327d5a093a1a8cc4c6a0"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": "0YPIovtLh5msFPFuCcn30R",
       "name": "CHO",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebfdb752f11d7c8ed3cf4dbc8a"
-    },
-    {
-      "rank": 17,
-      "id": "3DzRZC35HaSRnc4VrIbYYX",
-      "name": "Young Hash",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebe852416ae7be4e38d17cc9c8"
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-28T17:04:37.649Z",
+      "id": "1TWpolPg9A6sWDdk9w0kvi",
+      "name": "Troia Ghettizzata",
+      "artists": [
+        "LB GANG",
+        "ELBI",
+        "DoR3"
+      ]
+    },
+    {
+      "played_at": "2026-12-28T17:04:08.577Z",
+      "id": "1WM7v9ZYHlo8jGT8iObOhw",
+      "name": "Non guardarmi così",
+      "artists": [
+        "Sfera Ebbasta"
+      ]
+    },
+    {
+      "played_at": "2026-12-28T17:00:39.954Z",
+      "id": "7pG0C6EesefR2AklMqINEJ",
+      "name": "L Can",
+      "artists": [
+        "Young Hash",
+        "Mothz",
+        "Ksub"
+      ]
+    },
+    {
+      "played_at": "2026-12-28T16:59:20.015Z",
+      "id": "0BwdCKVk88lxeK27BAYm0e",
+      "name": "San Nicola",
+      "artists": [
+        "Young Hash",
+        "Mothz",
+        "Ksub"
+      ]
+    },
+    {
+      "played_at": "2026-12-28T16:55:36.524Z",
+      "id": "0Vodqlxlvg4GGUk5AwHt4M",
+      "name": "galera o libertà #189",
+      "artists": [
+        "dedde"
+      ]
+    },
+    {
+      "played_at": "2026-12-28T16:52:41.131Z",
+      "id": "3yW1q3R4FglYD4dUs2JbCA",
+      "name": "Cose Nostalgiche",
+      "artists": [
+        "Sfera Ebbasta"
+      ]
+    },
+    {
+      "played_at": "2026-12-28T07:44:22.461Z",
+      "id": "6JusQo3zeQk0oSKLJcCos4",
+      "name": "ME VS ME",
+      "artists": [
+        "PRACI"
+      ]
+    },
+    {
+      "played_at": "2026-12-28T07:43:50.195Z",
+      "id": "1A19Rhn0eiTnzv5roFgXXU",
+      "name": "Account",
+      "artists": [
+        "Sfera Ebbasta"
+      ]
+    },
     {
       "played_at": "2026-12-27T23:43:20.523Z",
       "id": "5lXLzaZoj4j4hfCYO687bN",
@@ -688,76 +758,6 @@
     },
     {
       "played_at": "2026-12-22T22:23:22.870Z",
-      "id": "3X2DWkLXNVGCMxB23Zeg7I",
-      "name": "Master Blaster (Jammin')",
-      "artists": [
-        "Stevie Wonder"
-      ]
-    },
-    {
-      "played_at": "2026-12-22T17:36:55.200Z",
-      "id": "5MJc4IVIt17xEt6angtZcq",
-      "name": "BUIO DAVANTI",
-      "artists": [
-        "Lazza"
-      ]
-    },
-    {
-      "played_at": "2026-12-22T17:35:45.615Z",
-      "id": "2Q4mwPVCB1mtFDnH0R6YqH",
-      "name": "Baghdad (feat. Kid Yugi)",
-      "artists": [
-        "Young Hash",
-        "Mothz",
-        "Ksub",
-        "Kid Yugi"
-      ]
-    },
-    {
-      "played_at": "2026-12-22T17:33:01.620Z",
-      "id": "6A2dRDIBolKdUxbPmTHz4W",
-      "name": "no vabbè (feat. Lazza)",
-      "artists": [
-        "Rose Villain",
-        "Lazza"
-      ]
-    },
-    {
-      "played_at": "2026-12-22T17:29:35.300Z",
-      "id": "4hZAxSYVhaiFousCQM8LFc",
-      "name": "Morto Mai (Piano Solo)",
-      "artists": [
-        "Lazza"
-      ]
-    },
-    {
-      "played_at": "2026-12-22T17:25:48.203Z",
-      "id": "2Z7sJKCxTH94KCRxJTd4O7",
-      "name": "SENZA RUMORE",
-      "artists": [
-        "Lazza"
-      ]
-    },
-    {
-      "played_at": "2026-12-22T17:21:58.541Z",
-      "id": "1k98jczpVBUfMYrl17atud",
-      "name": "MEZZE VERITÀ (feat. Kid Yugi)",
-      "artists": [
-        "Lazza",
-        "Kid Yugi"
-      ]
-    },
-    {
-      "played_at": "2026-12-22T17:06:29.999Z",
-      "id": "3igbfkHq3s5wGMvC8iAscj",
-      "name": "PARISIENNE",
-      "artists": [
-        "GIMS",
-        "La Mano 1.9"
-      ]
-    },
-    {
-      "played_at": "2026-12-22T16:46:40.875Z",
       "id": "3X2DWkLXNVGCMxB23Zeg7I",
       "name": "Master Blaster (Jammin')",
       "artists": [
