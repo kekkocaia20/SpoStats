@@ -37,21 +37,21 @@
     },
     {
       "rank": 4,
-      "id": "1A19Rhn0eiTnzv5roFgXXU",
-      "name": "Account",
-      "artists": [
-        "Sfera Ebbasta"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 5,
       "id": "60D27jhVYy14SZDFRcDJza",
       "name": "Paixão",
       "artists": [
         "Jul"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273a3fd3672cd284a9eec06e1d6"
+    },
+    {
+      "rank": 5,
+      "id": "1A19Rhn0eiTnzv5roFgXXU",
+      "name": "Account",
+      "artists": [
+        "Sfera Ebbasta"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
       "rank": 6,
@@ -65,6 +65,15 @@
     },
     {
       "rank": 7,
+      "id": "2zZxAdLZf3hhJHboKBMm29",
+      "name": "NINAO",
+      "artists": [
+        "GIMS"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2731b012e79a3124fad3af4355a"
+    },
+    {
+      "rank": 8,
       "id": "5u1uqhYrZQNe1YtKhacr2a",
       "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
       "artists": [
@@ -76,7 +85,7 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "6HsjIddCDjQHW9GwIFLz22",
       "name": "Acqua Santa",
       "artists": [
@@ -85,26 +94,7 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b273bf0ba366b35b3a29f74c8c18"
     },
     {
-      "rank": 9,
-      "id": "2zZxAdLZf3hhJHboKBMm29",
-      "name": "NINAO",
-      "artists": [
-        "GIMS"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2731b012e79a3124fad3af4355a"
-    },
-    {
       "rank": 10,
-      "id": "1QByOvEjCWw5rWd5NAlVev",
-      "name": "BADDIE ANTHEM (feat. KM)",
-      "artists": [
-        "CHO",
-        "KM"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b27309849bc76ecb6892a748de45"
-    },
-    {
-      "rank": 11,
       "id": "1ZjXB8zCroH0K2D3HS3KYr",
       "name": "Dal Dolore",
       "artists": [
@@ -113,7 +103,7 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b27307bcf71fd7d0e7139ef9a267"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "id": "3MnDwNKQcKWkWqIu1qzJXE",
       "name": "CI SARÒ (feat. 22simba, Tedua)",
       "artists": [
@@ -124,16 +114,17 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     },
     {
-      "rank": 13,
-      "id": "2PGcxFm284PpdW3xAbxt1h",
-      "name": "Purosangue",
+      "rank": 12,
+      "id": "1QByOvEjCWw5rWd5NAlVev",
+      "name": "BADDIE ANTHEM (feat. KM)",
       "artists": [
-        "Sfera Ebbasta"
+        "CHO",
+        "KM"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b27309849bc76ecb6892a748de45"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "id": "4wGJBNpa87qZK3zv4XAmd6",
       "name": "POVERO CON GLI SBATTI (feat. Promessa, Tedua) / STANDING OVATION (feat. Paky)",
       "artists": [
@@ -143,6 +134,15 @@
         "Paky"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
+    },
+    {
+      "rank": 14,
+      "id": "2PGcxFm284PpdW3xAbxt1h",
+      "name": "Purosangue",
+      "artists": [
+        "Sfera Ebbasta"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
       "rank": 15,
@@ -155,17 +155,6 @@
     },
     {
       "rank": 16,
-      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
-      "name": "Victory Lap (feat. Shiva, Geolier)",
-      "artists": [
-        "Sfera Ebbasta",
-        "Shiva",
-        "Geolier"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 17,
       "id": "2kg6Iin5TUKLfNWFVpoagK",
       "name": "BENNY BLANCO (feat. Achille Lauro, Tony Boy, Simba La Rue)",
       "artists": [
@@ -178,13 +167,24 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "id": "4p8U0Nls3dmfb25GuXKuTB",
       "name": "ME LO MERITO",
       "artists": [
         "Don Pero"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b2739083b31ffc094cd569420980"
+    },
+    {
+      "rank": 18,
+      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
+      "name": "Victory Lap (feat. Shiva, Geolier)",
+      "artists": [
+        "Sfera Ebbasta",
+        "Shiva",
+        "Geolier"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
       "rank": 19,
@@ -209,17 +209,17 @@
   "top_artists": [
     {
       "rank": 1,
-      "id": "23TFHmajVfBtlRx5MXqgoz",
-      "name": "Sfera Ebbasta",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebea97ad2e6714c818cebb166c"
-    },
-    {
-      "rank": 2,
       "id": "2E6AK3UPEGCvjnzuygCh2h",
       "name": "Night Skinny",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eba6a802b96ae4b54be6d4a52c"
+    },
+    {
+      "rank": 2,
+      "id": "23TFHmajVfBtlRx5MXqgoz",
+      "name": "Sfera Ebbasta",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5ebea97ad2e6714c818cebb166c"
     },
     {
       "rank": 3,
@@ -244,17 +244,17 @@
     },
     {
       "rank": 6,
-      "id": "3IW7ScrzXmPvZhB27hmfgy",
-      "name": "Jul",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebaa70253f73793a0ff061069e"
-    },
-    {
-      "rank": 7,
       "id": "5eDdy8QxB47JsLASK2FI1m",
       "name": "Noano",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb43e2f3717c792fba5101f53f"
+    },
+    {
+      "rank": 7,
+      "id": "0GOx72r5AAEKRGQFn3xqXK",
+      "name": "GIMS",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb77144f838397a467e807df65"
     },
     {
       "rank": 8,
@@ -272,45 +272,45 @@
     },
     {
       "rank": 10,
-      "id": "0EUR8jz8L936AEbV2Spkca",
-      "name": "Kid Yugi",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb900850c7826b981368ed66df"
-    },
-    {
-      "rank": 11,
       "id": "2K5nCggbhSZ00YCYP5qkZS",
       "name": "Shiva",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebaef53e971834894d112256a6"
     },
     {
-      "rank": 12,
-      "id": "0GOx72r5AAEKRGQFn3xqXK",
-      "name": "GIMS",
+      "rank": 11,
+      "id": "0EUR8jz8L936AEbV2Spkca",
+      "name": "Kid Yugi",
       "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb77144f838397a467e807df65"
+      "image": "https://i.scdn.co/image/ab6761610000e5eb900850c7826b981368ed66df"
+    },
+    {
+      "rank": 12,
+      "id": "3IW7ScrzXmPvZhB27hmfgy",
+      "name": "Jul",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5ebaa70253f73793a0ff061069e"
     },
     {
       "rank": 13,
-      "id": "3DzRZC35HaSRnc4VrIbYYX",
-      "name": "Young Hash",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebe852416ae7be4e38d17cc9c8"
-    },
-    {
-      "rank": 14,
       "id": "3LvwPiJQJ0da0GurKMToV0",
       "name": "Baby Gang",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb8edcd3fe24d4d37ed6c7c3c0"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "id": "6CKch2otN4SPznHf9ms5JF",
       "name": "Tony Effe",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebb28f356b0dafb29d5420aa20"
+    },
+    {
+      "rank": 15,
+      "id": "3DzRZC35HaSRnc4VrIbYYX",
+      "name": "Young Hash",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5ebe852416ae7be4e38d17cc9c8"
     },
     {
       "rank": 16,
@@ -335,6 +335,41 @@
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-30T16:32:51.563Z",
+      "id": "0r8Pe1yr2aw04IXFP00sC5",
+      "name": "Mocro Mafia (feat. Maes)",
+      "artists": [
+        "Baby Gang",
+        "Maes"
+      ]
+    },
+    {
+      "played_at": "2026-12-30T16:31:35.494Z",
+      "id": "0Fyqe4e5VjCaFjNSNYWa25",
+      "name": "SEYA",
+      "artists": [
+        "GIMS",
+        "SativaMusic",
+        "Morad"
+      ]
+    },
+    {
+      "played_at": "2026-12-30T16:13:14.460Z",
+      "id": "1gyHmYu70kqUhLfEU5gPjA",
+      "name": "CINEMA",
+      "artists": [
+        "Lazza"
+      ]
+    },
+    {
+      "played_at": "2026-12-30T07:42:51.767Z",
+      "id": "0ngRr9jrwrd4bhltVSHTEb",
+      "name": "SOLI",
+      "artists": [
+        "Marracash"
+      ]
+    },
     {
       "played_at": "2026-12-29T23:46:19.342Z",
       "id": "3igbfkHq3s5wGMvC8iAscj",
@@ -736,41 +771,6 @@
       "name": "Sir Duke",
       "artists": [
         "Stevie Wonder"
-      ]
-    },
-    {
-      "played_at": "2026-12-23T23:28:59.449Z",
-      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
-      "name": "Victory Lap (feat. Shiva, Geolier)",
-      "artists": [
-        "Sfera Ebbasta",
-        "Shiva",
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-23T23:27:03.040Z",
-      "id": "1A19Rhn0eiTnzv5roFgXXU",
-      "name": "Account",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-23T23:22:46.493Z",
-      "id": "3igbfkHq3s5wGMvC8iAscj",
-      "name": "PARISIENNE",
-      "artists": [
-        "GIMS",
-        "La Mano 1.9"
-      ]
-    },
-    {
-      "played_at": "2026-12-23T22:09:36.446Z",
-      "id": "4hZAxSYVhaiFousCQM8LFc",
-      "name": "Morto Mai (Piano Solo)",
-      "artists": [
-        "Lazza"
       ]
     }
   ]
