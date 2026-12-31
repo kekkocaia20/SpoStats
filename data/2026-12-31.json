@@ -115,16 +115,6 @@
     },
     {
       "rank": 12,
-      "id": "1QByOvEjCWw5rWd5NAlVev",
-      "name": "BADDIE ANTHEM (feat. KM)",
-      "artists": [
-        "CHO",
-        "KM"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b27309849bc76ecb6892a748de45"
-    },
-    {
-      "rank": 13,
       "id": "4wGJBNpa87qZK3zv4XAmd6",
       "name": "POVERO CON GLI SBATTI (feat. Promessa, Tedua) / STANDING OVATION (feat. Paky)",
       "artists": [
@@ -136,16 +126,7 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     },
     {
-      "rank": 14,
-      "id": "2PGcxFm284PpdW3xAbxt1h",
-      "name": "Purosangue",
-      "artists": [
-        "Sfera Ebbasta"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 15,
+      "rank": 13,
       "id": "6NjYhDWaI8jKgcSU0ZsJuz",
       "name": "Master Blaster (Jammin')",
       "artists": [
@@ -154,7 +135,7 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b273ee3d8573b47a75a0d8233b39"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "id": "2kg6Iin5TUKLfNWFVpoagK",
       "name": "BENNY BLANCO (feat. Achille Lauro, Tony Boy, Simba La Rue)",
       "artists": [
@@ -167,7 +148,7 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2736d20982c99d46ccfd055bac5"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "id": "4p8U0Nls3dmfb25GuXKuTB",
       "name": "ME LO MERITO",
       "artists": [
@@ -176,7 +157,16 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b2739083b31ffc094cd569420980"
     },
     {
-      "rank": 18,
+      "rank": 16,
+      "id": "2PGcxFm284PpdW3xAbxt1h",
+      "name": "Purosangue",
+      "artists": [
+        "Sfera Ebbasta"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
+      "rank": 17,
       "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
       "name": "Victory Lap (feat. Shiva, Geolier)",
       "artists": [
@@ -187,23 +177,32 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
-      "rank": 19,
-      "id": "5YHHKmrMGrgPK1rnHS9Oag",
-      "name": "BADBAD",
+      "rank": 18,
+      "id": "1QByOvEjCWw5rWd5NAlVev",
+      "name": "BADDIE ANTHEM (feat. KM)",
       "artists": [
-        "Noano",
+        "CHO",
         "KM"
       ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273070593ccbe5c81e1e16aa73f"
+      "album_image": "https://i.scdn.co/image/ab67616d0000b27309849bc76ecb6892a748de45"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "3yW1q3R4FglYD4dUs2JbCA",
       "name": "Cose Nostalgiche",
       "artists": [
         "Sfera Ebbasta"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
+      "rank": 20,
+      "id": "6dXMNTe1ztrLn3Ej1ZR7Ha",
+      "name": "CERTE COSE",
+      "artists": [
+        "Lazza"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b27390d7f08f5345410e0efff330"
     }
   ],
   "top_artists": [
@@ -335,6 +334,43 @@
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2026-12-31T12:42:49.789Z",
+      "id": "6t2kCvTsX28xQFwR3U6P9r",
+      "name": "Doppio Hublot (con Guè & Baby Gang)",
+      "artists": [
+        "Night Skinny",
+        "Guè",
+        "Baby Gang"
+      ]
+    },
+    {
+      "played_at": "2026-12-31T12:19:39.906Z",
+      "id": "4S8vx507OlHxh2jnWR8amD",
+      "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
+      "artists": [
+        "Night Skinny",
+        "Alkhazar",
+        "Guè",
+        "Speranza"
+      ]
+    },
+    {
+      "played_at": "2026-12-31T07:36:36.698Z",
+      "id": "6rxAqUW87sLqEpYN5TQS1B",
+      "name": "SENZA RUMORE (Concertos)",
+      "artists": [
+        "Lazza"
+      ]
+    },
+    {
+      "played_at": "2026-12-31T07:34:33.622Z",
+      "id": "4dYOn2HcUAOTSjFkacp31D",
+      "name": "PARTICOLARI SPORCHI",
+      "artists": [
+        "Tony Effe"
+      ]
+    },
     {
       "played_at": "2026-12-30T16:32:51.563Z",
       "id": "0r8Pe1yr2aw04IXFP00sC5",
@@ -739,38 +775,6 @@
         "Alkhazar",
         "Guè",
         "Speranza"
-      ]
-    },
-    {
-      "played_at": "2026-12-24T12:42:10.063Z",
-      "id": "1agLiWjSBYSTsKZLudOunC",
-      "name": "Shake Body",
-      "artists": [
-        "Skales"
-      ]
-    },
-    {
-      "played_at": "2026-12-24T11:26:12.236Z",
-      "id": "3NlLmKBJozwoi0k03Feb1N",
-      "name": "Isn't She Lovely",
-      "artists": [
-        "Stevie Wonder"
-      ]
-    },
-    {
-      "played_at": "2026-12-24T06:53:23.969Z",
-      "id": "6NjYhDWaI8jKgcSU0ZsJuz",
-      "name": "Master Blaster (Jammin')",
-      "artists": [
-        "Stevie Wonder"
-      ]
-    },
-    {
-      "played_at": "2026-12-24T06:47:11.791Z",
-      "id": "5C4Rolkoq8kqcsUibowcOu",
-      "name": "Sir Duke",
-      "artists": [
-        "Stevie Wonder"
       ]
     }
   ]
