@@ -46,6 +46,15 @@
     },
     {
       "rank": 5,
+      "id": "2zZxAdLZf3hhJHboKBMm29",
+      "name": "NINAO",
+      "artists": [
+        "GIMS"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b2731b012e79a3124fad3af4355a"
+    },
+    {
+      "rank": 6,
       "id": "1A19Rhn0eiTnzv5roFgXXU",
       "name": "Account",
       "artists": [
@@ -54,7 +63,7 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "1k98jczpVBUfMYrl17atud",
       "name": "MEZZE VERITÀ (feat. Kid Yugi)",
       "artists": [
@@ -62,15 +71,6 @@
         "Kid Yugi"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b27390d7f08f5345410e0efff330"
-    },
-    {
-      "rank": 7,
-      "id": "2zZxAdLZf3hhJHboKBMm29",
-      "name": "NINAO",
-      "artists": [
-        "GIMS"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b2731b012e79a3124fad3af4355a"
     },
     {
       "rank": 8,
@@ -86,21 +86,21 @@
     },
     {
       "rank": 9,
-      "id": "6HsjIddCDjQHW9GwIFLz22",
-      "name": "Acqua Santa",
-      "artists": [
-        "Shiva"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273bf0ba366b35b3a29f74c8c18"
-    },
-    {
-      "rank": 10,
       "id": "1ZjXB8zCroH0K2D3HS3KYr",
       "name": "Dal Dolore",
       "artists": [
         "DAYTONA KK"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b27307bcf71fd7d0e7139ef9a267"
+    },
+    {
+      "rank": 10,
+      "id": "6HsjIddCDjQHW9GwIFLz22",
+      "name": "Acqua Santa",
+      "artists": [
+        "Shiva"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273bf0ba366b35b3a29f74c8c18"
     },
     {
       "rank": 11,
@@ -158,15 +158,6 @@
     },
     {
       "rank": 16,
-      "id": "2PGcxFm284PpdW3xAbxt1h",
-      "name": "Purosangue",
-      "artists": [
-        "Sfera Ebbasta"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 17,
       "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
       "name": "Victory Lap (feat. Shiva, Geolier)",
       "artists": [
@@ -177,7 +168,25 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
     },
     {
+      "rank": 17,
+      "id": "2PGcxFm284PpdW3xAbxt1h",
+      "name": "Purosangue",
+      "artists": [
+        "Sfera Ebbasta"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
+    },
+    {
       "rank": 18,
+      "id": "6dXMNTe1ztrLn3Ej1ZR7Ha",
+      "name": "CERTE COSE",
+      "artists": [
+        "Lazza"
+      ],
+      "album_image": "https://i.scdn.co/image/ab67616d0000b27390d7f08f5345410e0efff330"
+    },
+    {
+      "rank": 19,
       "id": "1QByOvEjCWw5rWd5NAlVev",
       "name": "BADDIE ANTHEM (feat. KM)",
       "artists": [
@@ -187,22 +196,13 @@
       "album_image": "https://i.scdn.co/image/ab67616d0000b27309849bc76ecb6892a748de45"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": "3yW1q3R4FglYD4dUs2JbCA",
       "name": "Cose Nostalgiche",
       "artists": [
         "Sfera Ebbasta"
       ],
       "album_image": "https://i.scdn.co/image/ab67616d0000b273f7f95b53d9ce62ec31a29eec"
-    },
-    {
-      "rank": 20,
-      "id": "6dXMNTe1ztrLn3Ej1ZR7Ha",
-      "name": "CERTE COSE",
-      "artists": [
-        "Lazza"
-      ],
-      "album_image": "https://i.scdn.co/image/ab67616d0000b27390d7f08f5345410e0efff330"
     }
   ],
   "top_artists": [
@@ -243,10 +243,10 @@
     },
     {
       "rank": 6,
-      "id": "5eDdy8QxB47JsLASK2FI1m",
-      "name": "Noano",
+      "id": "2K5nCggbhSZ00YCYP5qkZS",
+      "name": "Shiva",
       "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5eb43e2f3717c792fba5101f53f"
+      "image": "https://i.scdn.co/image/ab6761610000e5ebaef53e971834894d112256a6"
     },
     {
       "rank": 7,
@@ -264,17 +264,17 @@
     },
     {
       "rank": 9,
+      "id": "5eDdy8QxB47JsLASK2FI1m",
+      "name": "Noano",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5eb43e2f3717c792fba5101f53f"
+    },
+    {
+      "rank": 10,
       "id": "1XXWmjLKrmLfAaeAnfRYm5",
       "name": "Red Family",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5ebe757202868f8ebc83ef12eac"
-    },
-    {
-      "rank": 10,
-      "id": "2K5nCggbhSZ00YCYP5qkZS",
-      "name": "Shiva",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebaef53e971834894d112256a6"
     },
     {
       "rank": 11,
@@ -306,17 +306,17 @@
     },
     {
       "rank": 15,
-      "id": "3DzRZC35HaSRnc4VrIbYYX",
-      "name": "Young Hash",
-      "genres": [],
-      "image": "https://i.scdn.co/image/ab6761610000e5ebe852416ae7be4e38d17cc9c8"
-    },
-    {
-      "rank": 16,
       "id": "6PsQc21YZU7WNfiODG69Qk",
       "name": "Tony Boy",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb547e327d5a093a1a8cc4c6a0"
+    },
+    {
+      "rank": 16,
+      "id": "3DzRZC35HaSRnc4VrIbYYX",
+      "name": "Young Hash",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5ebe852416ae7be4e38d17cc9c8"
     },
     {
       "rank": 17,
@@ -331,9 +331,163 @@
       "name": "Issah",
       "genres": [],
       "image": "https://i.scdn.co/image/ab6761610000e5eb69d7f4097eaba5208166dd85"
+    },
+    {
+      "rank": 19,
+      "id": "5Otk4eRecMMbC5YR4Iliou",
+      "name": "Le-one",
+      "genres": [],
+      "image": "https://i.scdn.co/image/ab6761610000e5ebfe8aee930a855dd6bd82f0da"
     }
   ],
   "recently_played": [
+    {
+      "played_at": "2027-01-01T16:11:54.400Z",
+      "id": "3tusXESXzq58pxemK1diEu",
+      "name": "NUN CAGNAM MAJE",
+      "artists": [
+        "Christian Liguori",
+        "Rivreck"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T15:54:52.794Z",
+      "id": "0y25WRQSOEPfooF2n822BG",
+      "name": "In automatico",
+      "artists": [
+        "Tony Boy"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T15:46:54.700Z",
+      "id": "7r9hUF9vWuuTPqGK3YS6Oy",
+      "name": "OUV3RTURE",
+      "artists": [
+        "Lazza"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T15:42:11.792Z",
+      "id": "4jQXob4O2O0hfsVmKuI7tB",
+      "name": "OTTOBRE (feat. ayo ally)",
+      "artists": [
+        "Rondodasosa",
+        "ayo ally"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T15:39:40.548Z",
+      "id": "5OjQ6ltr3jepBI1t9efVIM",
+      "name": "Re Mida (Piano Solo)",
+      "artists": [
+        "Lazza"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T15:36:38.906Z",
+      "id": "2GZ6ssYlt7vh0ddoFm0GpR",
+      "name": "Desperado",
+      "artists": [
+        "Lazza"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T15:30:47.610Z",
+      "id": "5MJc4IVIt17xEt6angtZcq",
+      "name": "BUIO DAVANTI",
+      "artists": [
+        "Lazza"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T15:26:56.119Z",
+      "id": "5r9wBfbbK4JcZUEAGFg6su",
+      "name": "Sola (feat. Lazza, Tedua)",
+      "artists": [
+        "Baby Gang",
+        "Higashi",
+        "Lazza",
+        "Tedua"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T15:15:43.925Z",
+      "id": "1gyHmYu70kqUhLfEU5gPjA",
+      "name": "CINEMA",
+      "artists": [
+        "Lazza"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T15:07:42.527Z",
+      "id": "6rxAqUW87sLqEpYN5TQS1B",
+      "name": "SENZA RUMORE (Concertos)",
+      "artists": [
+        "Lazza"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T15:03:40.532Z",
+      "id": "2ySUSHhkltyM9LGaFbFXbj",
+      "name": "Soli A Milano (feat. Elodie)",
+      "artists": [
+        "Club Dogo",
+        "Elodie"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T14:53:04.749Z",
+      "id": "6dXMNTe1ztrLn3Ej1ZR7Ha",
+      "name": "CERTE COSE",
+      "artists": [
+        "Lazza"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T14:40:55.861Z",
+      "id": "1A19Rhn0eiTnzv5roFgXXU",
+      "name": "Account",
+      "artists": [
+        "Sfera Ebbasta"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T14:37:44.463Z",
+      "id": "2PGcxFm284PpdW3xAbxt1h",
+      "name": "Purosangue",
+      "artists": [
+        "Sfera Ebbasta"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T14:27:14.743Z",
+      "id": "5E67xter2YEAFW0PHzoarV",
+      "name": "LEGGENDA",
+      "artists": [
+        "Geolier"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T14:24:06.289Z",
+      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
+      "name": "Victory Lap (feat. Shiva, Geolier)",
+      "artists": [
+        "Sfera Ebbasta",
+        "Shiva",
+        "Geolier"
+      ]
+    },
+    {
+      "played_at": "2027-01-01T14:19:37.652Z",
+      "id": "5u1uqhYrZQNe1YtKhacr2a",
+      "name": "POCHI SECONDI (feat. Jake La Furia, Promessa, Frah Quintale)",
+      "artists": [
+        "Night Skinny",
+        "Jake La Furia",
+        "Promessa",
+        "Frah Quintale"
+      ]
+    },
     {
       "played_at": "2026-12-31T12:42:49.789Z",
       "id": "6t2kCvTsX28xQFwR3U6P9r",
@@ -622,139 +776,6 @@
       "name": "BUIO DAVANTI",
       "artists": [
         "Lazza"
-      ]
-    },
-    {
-      "played_at": "2026-12-27T21:20:31.731Z",
-      "id": "1A19Rhn0eiTnzv5roFgXXU",
-      "name": "Account",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-26T22:00:02.882Z",
-      "id": "65mFtMgnv4Utz3sCipiGh6",
-      "name": "SILK ROAD (feat. Artie 5ive, Guè, Jake La Furia)",
-      "artists": [
-        "Night Skinny",
-        "Artie 5ive",
-        "Guè",
-        "Jake La Furia"
-      ]
-    },
-    {
-      "played_at": "2026-12-26T21:58:51.706Z",
-      "id": "4S8vx507OlHxh2jnWR8amD",
-      "name": "MILLION (feat. Alkhazar, Guè) / VIA DELLA SETE (feat. Speranza)",
-      "artists": [
-        "Night Skinny",
-        "Alkhazar",
-        "Guè",
-        "Speranza"
-      ]
-    },
-    {
-      "played_at": "2026-12-26T20:34:30.109Z",
-      "id": "36MCAGQ6jyjsCGE5gHLVAb",
-      "name": "Colpevole RMX (feat. Geolier)",
-      "artists": [
-        "Tony Effe",
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-26T20:24:47.430Z",
-      "id": "1lKCEBF9dBDOklnyl5tbK9",
-      "name": "Miez A Via (feat. Geolier)",
-      "artists": [
-        "Baby Gang",
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-26T20:21:39.028Z",
-      "id": "4QHaWdrl7bdAhz72rb36rO",
-      "name": "Moncler",
-      "artists": [
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-26T19:57:19.803Z",
-      "id": "1WM7v9ZYHlo8jGT8iObOhw",
-      "name": "Non guardarmi così",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-26T19:48:17.873Z",
-      "id": "3yW1q3R4FglYD4dUs2JbCA",
-      "name": "Cose Nostalgiche",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-26T19:44:49.108Z",
-      "id": "00GbL4UEayvTmuRviSuQ2h",
-      "name": "RIONE (feat. Geolier)",
-      "artists": [
-        "Night Skinny",
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-26T19:40:36.610Z",
-      "id": "5enru95abMUdvoZGqaWqjL",
-      "name": "800 cv",
-      "artists": [
-        "Sfera Ebbasta"
-      ]
-    },
-    {
-      "played_at": "2026-12-26T19:37:11.011Z",
-      "id": "1lslS1hUsIvAScXvWVTLt2",
-      "name": "INTRO (La Bella Vita)",
-      "artists": [
-        "Artie 5ive"
-      ]
-    },
-    {
-      "played_at": "2026-12-26T10:43:49.296Z",
-      "id": "2tmwbR99VkM2oJ2dWZ8Vx4",
-      "name": "Victory Lap (feat. Shiva, Geolier)",
-      "artists": [
-        "Sfera Ebbasta",
-        "Shiva",
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-25T12:00:11.771Z",
-      "id": "5eqZTkbRgfNphFukrFELXV",
-      "name": "P'FORZ",
-      "artists": [
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-25T11:48:44.865Z",
-      "id": "2jTBeAiQJjzR06f8xXH2FB",
-      "name": "RIONE DI DOMENICA",
-      "artists": [
-        "Geolier"
-      ]
-    },
-    {
-      "played_at": "2026-12-25T11:42:22.239Z",
-      "id": "0TK60zhllub2uzbpkckwiD",
-      "name": "Assistente Sociale (feat. Simba La Rue)",
-      "artists": [
-        "Baby Gang",
-        "Higashi",
-        "Simba La Rue"
       ]
     }
   ]
